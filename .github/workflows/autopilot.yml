@@ -1,0 +1,66 @@
+name: Autopilot
+
+# Every day: one post on Highkeep's own accounts (Bluesky, Mastodon, Discord, Telegram; each only if its secret is set).
+# Every Monday: a new Scam Watch report on highkeeplabs.com/blog, sent to search engines through IndexNow.
+on:
+  schedule:
+    - cron: "41 15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (write nothing, post nothing)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore memory
+        uses: actions/cache/restore@v4
+        with:
+          path: .autopilot-state
+          key: autopilot-${{ github.run_id }}
+          restore-keys: autopilot-
+
+      - name: Run
+        env:
+          AUTOPILOT_DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '' }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_URL: ${{ secrets.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python3 .autopilot/autopilot.py
+
+      - name: Save memory
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        uses: actions/cache/save@v4
+        with:
+          path: .autopilot-state
+          key: autopilot-${{ github.run_id }}
+
+      - name: Publish site changes
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git add -A blog sitemap.xml guides/index.html
+          if git diff --cached --quiet; then echo "No site changes."; exit 0; fi
+          git -c user.name="Highkeep Labs" -c user.email="Wubbu@users.noreply.github.com" commit -q -m "Scam Watch $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
+          # Pushes made with GITHUB_TOKEN don't start other workflows, so tell search engines here.
+          sleep 90
+          python3 .autopilot/autopilot.py --indexnow .autopilot-urls.txt
