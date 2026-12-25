@@ -145,7 +145,6 @@
 },
 "PayPal": {
 "authpaypal.app": "",
-"deutschland-pc-verification-paypal.com": "",
 "help-paypal.de": "",
 "paypai.me": "",
 "paypal-account-verify.com": "",
@@ -362,6 +361,7 @@
 "mails-binance-secure.com": "",
 "secure-binance.us": "",
 "secure-vault-binance.com": "",
+"supportbinance.services": "2026-12-25",
 "tr-binancelogin.net": "",
 "travala-blnance-digitalairdrop.com": "",
 "travala-blnance-digitalairdrop.org": "",
