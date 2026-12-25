@@ -520,9 +520,9 @@ def ensure_sitemap(urls: list[str]):
     """Site releases rewrite sitemap.xml, so the blog pages are added back every run."""
     path = ROOT / "sitemap.xml"
     text = path.read_text(encoding="utf-8")
-    missing = [u for u in urls if f"<loc>{u}</loc>" not in text]
+    missing = [u for u in dict.fromkeys(urls) if f"<loc>{u}</loc>" not in text]
     if missing:
-        add = "".join(f"<url><loc>{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in missing)
+        add = "".join(f"  <url><loc>{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>\n" for u in missing)
         path.write_text(text.replace("</urlset>", add + "</urlset>"), encoding="utf-8")
 
 

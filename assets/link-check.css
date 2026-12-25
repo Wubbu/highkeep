@@ -13,6 +13,7 @@
 .lc-result.warn { border-left-color: #fbbf24; } .lc-result.warn h2 { color: #fbbf24; }
 .lc-result.bad { border-left-color: var(--bad); } .lc-result.bad h2 { color: var(--bad); }
 .lc .cta-box { margin-top: 18px; }
+.lc-lang { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 34px; font-size: 15px; }
 .lc details { border-bottom: 1px solid var(--line); padding: 15px 0; }
 .lc summary { cursor: pointer; font-weight: 600; }
 .lc details p { margin: 10px 0 0; color: var(--muted); }

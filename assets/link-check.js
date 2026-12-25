@@ -164,33 +164,44 @@ function show(kind, title, host, ...lines) {
   box.hidden = false;
   $("lcMore").hidden = kind === "ask";
 }
+// The page can bring its own language: <script type="application/json" id="lcText">
+const TEXT = {
+  ask_t: "That doesn't look like a link", ask_1: "Paste an address like discord.com or https://example.com/page.",
+  load_t: "Couldn't load the list", load_1: "Check your connection and try again.",
+  bad_t: "Don't open it", bad_1: "This site is known for malware, phishing or scams.", bad_2: "Already typed a password there? Change it now, everywhere you use it.",
+  why_letters: "It uses letters from another alphabet to look like a real address.", why_swap: "Look closely: the name is spelled wrong.",
+  why_name: "It uses {brand}'s name, but isn't their main site.",
+  fake_t: "Probably not {brand}", fake_t0: "This could be a fake", real: "The real one is {real}.", fake_2: "Don't sign in or pay there.",
+  short_t: "This hides where it goes", short_1: "It's a short link, so the real address only shows after you click.", short_2: "Open it only if you trust who sent it.",
+  brand_t: "The real {brand}", brand_1: "This is their official address.",
+  ok_t: "No known threats", ok_1: "It isn't on our list of dangerous sites and doesn't copy a well-known one.",
+  ok_2: "That's a good sign, not a guarantee. Be careful if anyone rushes you to log in, pay or download.",
+  ...JSON.parse($("lcText")?.textContent || "{}"),
+};
+const say = (k, brand) => TEXT[k].replace("{brand}", brand || "");
 async function check(text) {
   const host = hostFrom(text);
-  if (!host) return show("ask", "That doesn't look like a link", "", "Paste an address like discord.com or https://example.com/page.");
+  if (!host) return show("ask", say("ask_t"), "", say("ask_1"));
   const ds = parents(host);
   let bad;
   try {
     const now = await loadFresh();
     bad = ds.some((d) => now.has(d)) || (await Promise.all(ds.map(listed))).includes(true);
   } catch {
-    return show("ask", "Couldn't load the list", "", "Check your connection and try again.");
+    return show("ask", say("load_t"), "", say("load_1"));
   }
-  if (bad) return show("bad", "Don't open it", host, "This site is known for malware, phishing or scams.",
-    "Already typed a password there? Change it now, everywhere you use it.");
+  if (bad) return show("bad", say("bad_t"), host, say("bad_1"), say("bad_2"));
   const f = lookalike(host);
   if (f) {
-    const why = f.how === "letters" ? "It uses letters from another alphabet to look like a real address."
-      : f.how === "swap" || f.how === "typo" ? "Look closely: the name is spelled wrong."
-      : `It uses ${f.brand}'s name, but isn't their main site.`;
-    return show("warn", f.brand ? `Probably not ${f.brand}` : "This could be a fake", host, why,
-      ...(f.real ? [["The real one is ", { b: f.real }, "."]] : []), "Don't sign in or pay there.");
+    const why = say(f.how === "letters" ? "why_letters" : f.how === "swap" || f.how === "typo" ? "why_swap" : "why_name", f.brand);
+    const [before, after] = TEXT.real.split("{real}");
+    return show("warn", f.brand ? say("fake_t", f.brand) : say("fake_t0"), host, why,
+      ...(f.real ? [[before, { b: f.real }, after]] : []), say("fake_2"));
   }
-  if (SHORT.has(host)) return show("warn", "This hides where it goes", host, "It's a short link, so the real address only shows after you click.",
-    "Open it only if you trust who sent it.");
+  if (SHORT.has(host)) return show("warn", say("short_t"), host, say("short_1"), say("short_2"));
   const brand = Object.entries(BRANDS).find(([, b]) => b.real[0] === host);
-  if (brand) return show("good", `The real ${brand[0]}`, host, "This is their official address.");
-  show("good", "No known threats", host, "It isn't on our list of dangerous sites and doesn't copy a well-known one.",
-    "That's a good sign, not a guarantee. Be careful if anyone rushes you to log in, pay or download.");
+  if (brand) return show("good", say("brand_t", brand[0]), host, say("brand_1"));
+  show("good", say("ok_t"), host, say("ok_1"), say("ok_2"));
 }
 $("lcForm").addEventListener("submit", async (e) => {
   e.preventDefault();
