@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 STATE_DIR = Path(os.environ.get("AUTOPILOT_STATE", ROOT / ".autopilot-state"))
 STATE_FILE = STATE_DIR / "state.json"
 SITE = "https://highkeeplabs.com"
-DOWNLOAD = f"{SITE}/downloads/HighkeepSetup.exe"
+DOWNLOAD = "https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe"
 DRY = os.environ.get("AUTOPILOT_DRY_RUN", "") == "1"
 TODAY = dt.date.fromisoformat(os.environ["AUTOPILOT_DATE"]) if os.environ.get("AUTOPILOT_DATE") else dt.datetime.now(dt.timezone.utc).date()
 LISTS = [
