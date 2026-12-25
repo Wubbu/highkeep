@@ -1,18 +1,18 @@
 {
-  "version": "0.21.0",
-  "runtime": "py312-qt612-r1",
-  "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.21.0-bridge.hkupdate",
-  "sha256": "4f09f2cb469302b8a67e3a479783425c2b9e09edaf586d16dffe268e5246dfc6",
-  "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
-  "published": "2026-11-12T08:27:04Z",
-  "notes": "Safer password vault (locks when your PC locks or sleeps, harder to crack) and a new update signing key.",
-  "v2": {
-    "version": "0.21.41",
+    "version": "0.21.0",
     "runtime": "py312-qt612-r1",
-    "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.21.41.hkupdate",
-    "sha256": "c5728966a1745fa1a1a5b0b3c9bf8caff5196f16ec10c91595c38ee3d89115cf",
+    "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.21.0-bridge.hkupdate",
+    "sha256": "4f09f2cb469302b8a67e3a479783425c2b9e09edaf586d16dffe268e5246dfc6",
     "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
-    "published": "2026-11-28T09:20:43Z",
-    "notes": "New look for the Highkeep icon (cleaner shield, no center line). Updated installs keep their verified signature."
-  }
+    "published": "2026-11-12T08:27:04Z",
+    "notes": "Safer password vault (locks when your PC locks or sleeps, harder to crack) and a new update signing key.",
+    "v2": {
+        "version": "0.23.0",
+        "runtime": "py312-qt612-r1",
+        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.23.0.hkupdate",
+        "sha256": "de19d9acf58f4b22c134bedf8dbb3295fbedeed17314e71eadbbae8f11872cb3",
+        "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
+        "published": "2026-12-25T01:09:32Z",
+        "notes": "A simpler Highkeep: fewer pages, less text, one-click setup. New: File Safe (undo ransomware), camera guard, USB check, password import and a free 14-day Pro trial."
+    }
 }

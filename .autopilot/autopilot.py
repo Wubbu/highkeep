@@ -452,8 +452,8 @@ def write_article(data: dict, new: dict, week_new_known: bool) -> tuple[str, str
             parts.append(f"<li><b>{e(brand)}:</b> {e(BRAND_TIPS[brand])}</li>")
     parts.append("<li>Read the address right before the first single slash. That's the site you're really on, "
                  "and it's the one thing a copy can't fake.</li></ul>")
-    parts.append('<aside class="cta-box"><h2>Let your PC catch the fakes for you</h2><p>Highkeep blocks known scam and fake '
-                 'download sites, hides sponsored search results, and marks every link safe or dangerous before you click. '
+    parts.append('<aside class="cta-box"><h2>Let your PC catch the fakes for you</h2><p>Highkeep blocks scam and fake '
+                 'download sites, hides sponsored search results, and shows which links are safe before you click. '
                  'Free for Windows 10 and 11.</p>'
                  f'<a class="btn btn-main" href="{DOWNLOAD}">Download Highkeep free</a></aside>')
     parts.append('<p class="fine">Numbers come from the public <a href="https://github.com/hagezi/dns-blocklists">HaGeZi '

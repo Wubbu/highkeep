@@ -1,0 +1,38 @@
+name: Release
+
+# When update.json announces a new version, the signed installer from downloads/ also becomes a GitHub release: a second
+# place to get it, and GitHub counts how often it's downloaded.
+on:
+  push:
+    branches: [main]
+    paths: ["update.json", ".github/workflows/release.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the release
+        run: |
+          v=$(python3 -c "import json; print(json.load(open('update.json'))['v2']['version'])")
+          if gh release view "v$v" >/dev/null 2>&1; then echo "v$v is already out"; exit 0; fi
+          (cd downloads && sha256sum -c <(grep "HighkeepSetup.exe" ../SHA256SUMS.txt))
+          sha=$(sha256sum downloads/HighkeepSetup.exe | cut -d' ' -f1)
+          {
+            python3 -c "import json; print(json.load(open('update.json'))['v2']['notes'])"
+            echo
+            echo "**HighkeepSetup.exe** is the installer for Windows 10 and 11 (64-bit), digitally signed. Highkeep updates itself after that."
+            echo
+            echo "SHA-256: \`$sha\`"
+            echo
+            echo "Website: https://highkeeplabs.com"
+          } > notes.md
+          gh release create "v$v" downloads/HighkeepSetup.exe --latest --title "Highkeep $v" --notes-file notes.md --target "$GITHUB_SHA"

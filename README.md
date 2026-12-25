@@ -1,20 +1,14 @@
-# Highkeep: free antivirus, scam site blocker and link checker for Windows
+# Highkeep
 
-**Website and download: https://highkeeplabs.com**
+Free antivirus for Windows 10 and 11 that stops viruses, blocks scam sites and ads, and shows which links are safe before you click.
 
-Highkeep is free security software for Windows 10 and 11:
+**Download: https://highkeeplabs.com**
 
-- **Antivirus** that stops password stealers and ransomware by what they do, so new versions get caught too
-- **Scam and malware site blocker** plus an ad and tracker blocker
-- **Link checker** that marks links safe or dangerous before you click, on every site (Discord, Gmail, Reddit and more)
-- **Browser extension** for Chrome and Edge (Highkeep Shield)
+![The Highkeep app](assets/app-home.webp)
 
-Free guides: [how to spot a fake download](https://highkeeplabs.com/guides/how-to-spot-a-fake-download/),
-[Discord scams](https://highkeeplabs.com/guides/discord-scams/), and
-[where to safely download 50+ popular apps](https://highkeeplabs.com/guides/#apps).
+- **Free:** virus scans, live protection, scam site and ad blocker, link checker, password vault
+- **Pro:** undo ransomware, stop password stealers, and more ([pricing](https://highkeeplabs.com/#pricing), 14-day free trial)
+- **Guides:** [spot a fake download](https://highkeeplabs.com/guides/how-to-spot-a-fake-download/), [Discord scams](https://highkeeplabs.com/guides/discord-scams/), [download popular apps safely](https://highkeeplabs.com/guides/#apps)
 
-## About this repository
-
-This repository hosts the website and the released files. Highkeep checks every update for its release signature
-before installing it. File checksums: [SHA256SUMS.txt](SHA256SUMS.txt). Report security problems privately:
-https://highkeeplabs.com/report/
+This repository holds the website and the released files. Every update is signed, and Highkeep checks the signature before installing it.
+Checksums: [SHA256SUMS.txt](SHA256SUMS.txt). Security problems: https://highkeeplabs.com/report/
