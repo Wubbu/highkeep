@@ -7,12 +7,12 @@
     "published": "2026-11-12T08:27:04Z",
     "notes": "Safer password vault (locks when your PC locks or sleeps, harder to crack) and a new update signing key.",
     "v2": {
-        "version": "0.23.0",
+        "version": "0.23.2",
         "runtime": "py312-qt612-r1",
-        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.23.0.hkupdate",
-        "sha256": "de19d9acf58f4b22c134bedf8dbb3295fbedeed17314e71eadbbae8f11872cb3",
+        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.23.2.hkupdate",
+        "sha256": "37efd8da2cb5c48f43c46d7c52b29ddabc972c5161234dc31a19f35459d7a1f0",
         "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
-        "published": "2026-12-25T01:09:32Z",
-        "notes": "A simpler Highkeep: fewer pages, less text, one-click setup. New: File Safe (undo ransomware), camera guard, USB check, password import and a free 14-day Pro trial."
+        "published": "2026-12-25T04:55:17Z",
+        "notes": "Setup now works on brand-new Windows accounts, every Highkeep file is signed, and Highkeep Shield 0.9.1 no longer warns about real country sites such as google.it."
     }
 }
