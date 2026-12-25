@@ -11,5 +11,6 @@
 - [Free link checker](https://highkeeplabs.com/link-check/): checks a link in the browser, the link is never sent anywhere
 - [Password leak check](https://highkeeplabs.com/password-check/)
 - [Guides about scams and fake downloads](https://highkeeplabs.com/guides/)
+- [Is Highkeep safe?](https://highkeeplabs.com/guides/is-highkeep-safe/): how to check it yourself
 - [Privacy policy](https://highkeeplabs.com/privacy/)
 - [Contact](https://highkeeplabs.com/report/): support@highkeeplabs.com

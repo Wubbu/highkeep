@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is Highkeep Safe? How to Check for Yourself</title>
+<meta name="description" content="Who makes Highkeep, what it sends over the internet, why Windows or a virus scanner may warn about it, and how to check the file yourself.">
+<link rel="canonical" href="https://highkeeplabs.com/guides/is-highkeep-safe/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="Is Highkeep Safe? How to Check for Yourself">
+<meta property="og:description" content="Who makes Highkeep, what it sends over the internet, why Windows or a virus scanner may warn about it, and how to check the file yourself.">
+<meta property="og:url" content="https://highkeeplabs.com/guides/is-highkeep-safe/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is Highkeep Safe? How to Check for Yourself", "description": "Who makes Highkeep, what it sends over the internet, why Windows or a virus scanner may warn about it, and how to check the file yourself.", "dateModified": "2026-12-25", "datePublished": "2026-12-25", "mainEntityOfPage": "https://highkeeplabs.com/guides/is-highkeep-safe/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://highkeeplabs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Is Highkeep Safe? How to Check for Yourself", "item": "https://highkeeplabs.com/guides/is-highkeep-safe/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main>
+<p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>Is Highkeep Safe? How to Check for Yourself</span></p>
+<article>
+<h1>Is Highkeep Safe? How to Check for Yourself</h1>
+<p class="updated">Updated December 2026</p>
+
+<p>Highkeep is new, so it's fair to ask. Here's what you can check without taking our word for it.</p>
+<h2>It's signed</h2>
+<p>Right-click <code>HighkeepSetup.exe</code>, open <b>Properties</b>, then <b>Digital Signatures</b>. The signature shows the file comes from us and nobody changed it. Microsoft checked our identity before we could sign.</p>
+<h2>It's the same file for everyone</h2>
+<p>The current installer's SHA-256 is <code>27a3decd882441a69dff288a61dc1bf5c380c9145ee5f4c6d67223d72eb87f55</code>. In PowerShell, <code>Get-FileHash HighkeepSetup.exe</code> shows the number of your copy.</p>
+<h2>What it sends</h2>
+<p>It downloads updates and scam lists, and checks your license if you have Pro. It never uploads your files, your browsing or your passwords. If you check an email address for leaks, that address goes to the free service that answers. There's no account. The <a href="/privacy/">privacy policy</a> lists every connection.</p>
+<h2>Why Windows may warn you</h2>
+<p>"Windows protected your PC" appears for any program that not many people have downloaded yet. It isn't a virus alert.</p>
+<h2>Why some virus scanners flag it</h2>
+<p>If you <a href="https://www.virustotal.com/gui/file/27a3decd882441a69dff288a61dc1bf5c380c9145ee5f4c6d67223d72eb87f55">look it up on VirusTotal</a>, a few of the 60 or more scanners there may say "trojan". They're guessing: a new program that looks after your passwords and watches other programs can resemble the things it protects you from. We ask their makers to fix these mistakes.</p>
+<p>We also check each installer with an up-to-date Microsoft Defender on Windows.</p>
+<h2>You can leave anytime</h2>
+<p>Uninstall it in Windows Settings, under Apps. Pro has a 14-day refund, and a free trial that needs no card.</p>
+<p>Still unsure? Ask us at <a href="mailto:support@highkeeplabs.com">support@highkeeplabs.com</a>.</p>
+
+<aside class="cta-box">
+<h2>Try it</h2>
+<p>Highkeep blocks scam and fake download sites, hides sponsored search results, and shows which links are safe before you click. Free for Windows 10 and 11.</p>
+<a class="btn btn-main" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a>
+</aside>
+<h2>Related guides</h2>
+<ul class="rel"><li><a href="/guides/do-i-need-antivirus-on-windows-11/">Do You Need an Antivirus on Windows 11? An Honest Answer</a></li><li><a href="/guides/how-to-spot-a-fake-download/">How to Spot a Fake Download Site Before It&#x27;s Too Late</a></li><li><a href="/guides/">All guides</a></li></ul>
+</article>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>
