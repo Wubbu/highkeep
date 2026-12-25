@@ -10,6 +10,7 @@ Every day it:
   3. Posts it to Highkeep's OWN accounts that have a secret set: Bluesky, Mastodon, a Discord channel (webhook),
      a Telegram channel.
   4. Once a week, publishes a "Scam Watch" article on highkeeplabs.com/blog (search engines get told by IndexNow).
+  5. Refreshes the lists of known fake sites on highkeeplabs.com/fake-sites (fakesites.py).
 
 It never posts in other people's communities, never comments, follows, likes or messages anyone.
 Secrets (Settings > Secrets and variables > Actions): BLUESKY_HANDLE + BLUESKY_APP_PASSWORD, MASTODON_URL + MASTODON_TOKEN,
@@ -30,6 +31,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+import fakesites
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE_DIR = Path(os.environ.get("AUTOPILOT_STATE", ROOT / ".autopilot-state"))
@@ -440,7 +443,9 @@ def write_article(data: dict, new: dict, week_new_known: bool) -> tuple[str, str
     parts.append("<h2>Brands being copied</h2><ul>")
     for brand, sites in rows[:10]:
         extra = f" ({len(new[brand]):,} new this week)" if week_new_known and new.get(brand) else ""
-        parts.append(f"<li><b>{e(brand)}</b>: {len(sites):,} look-alike sites{e(extra)}</li>")
+        page = ROOT / "fake-sites" / fakesites.slug(brand) / "index.html"
+        name = f'<a href="/fake-sites/{fakesites.slug(brand)}/"><b>{e(brand)}</b></a>' if page.exists() else f"<b>{e(brand)}</b>"
+        parts.append(f"<li>{name}: {len(sites):,} look-alike sites{e(extra)}</li>")
     parts.append("</ul>")
     examples = [d for b, _ in rows[:4] for d in pick_examples(new.get(b) or data[b], 3)][:9]
     if examples:
@@ -582,6 +587,13 @@ def main():
         log(f"Article: {title} -> {blog_url}")
         changed_urls.append(blog_url)
         state["week"] = data
+    try:
+        fresh_pages = fakesites.build(ROOT, data, BRANDS, _near, page_shell, TODAY, SITE, DOWNLOAD)
+        ensure_sitemap(fakesites.urls(ROOT, SITE))
+        changed_urls += fresh_pages
+        log(f"Fake site lists: {len(fresh_pages)} page(s) changed")
+    except Exception as exc:                             # the rest of the day's work goes on without them
+        log(f"Fake site lists: error {type(exc).__name__}: {exc}")
     if (ROOT / "blog").is_dir():
         changed_urls += rebuild_blog_index()
         ensure_sitemap(changed_urls)

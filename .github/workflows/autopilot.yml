@@ -57,9 +57,9 @@ jobs:
       - name: Publish site changes
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
         run: |
-          git add -A blog sitemap.xml guides/index.html
+          git add -A blog fake-sites sitemap.xml guides/index.html
           if git diff --cached --quiet; then echo "No site changes."; exit 0; fi
-          git -c user.name="Highkeep Labs" -c user.email="Wubbu@users.noreply.github.com" commit -q -m "Scam Watch $(date -u +%F)"
+          git -c user.name="Highkeep Labs" -c user.email="Wubbu@users.noreply.github.com" commit -q -m "Scam Watch and fake site lists $(date -u +%F)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
           # Pushes made with GITHUB_TOKEN don't start other workflows, so tell search engines here.
           sleep 90

@@ -1,0 +1,2 @@
+.fakes { columns: 3 220px; column-gap: 28px; list-style: none; padding: 0; margin: 14px 0 0; font-size: 15px; }
+.fakes li { break-inside: avoid; margin: 0 0 7px; overflow-wrap: anywhere; }
