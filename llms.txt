@@ -1,0 +1,15 @@
+# Highkeep
+
+> Free antivirus for Windows 10 and 11 that stops viruses, blocks scam sites and ads, and shows which links are safe before you click. Made by Highkeep Labs. Runs next to Microsoft Defender.
+
+- Free, no time limit: virus scans, live protection, scam site and ad blocker, link checker, safer Windows settings, password vault. No account, no ads.
+- Pro ($3.99 a month or $29.99 a year, 14-day free trial, 3 PCs): restores files after ransomware, stops password stealers and keyloggers, camera and mic guard, asks before unknown programs run, fake CAPTCHA guard, startup watch, weekly password leak check.
+- Limits: no antivirus catches everything, and Highkeep has not been tested by an independent lab yet.
+
+## Pages
+- [Home and pricing](https://highkeeplabs.com/)
+- [Free link checker](https://highkeeplabs.com/link-check/): checks a link in the browser, the link is never sent anywhere
+- [Password leak check](https://highkeeplabs.com/password-check/)
+- [Guides about scams and fake downloads](https://highkeeplabs.com/guides/)
+- [Privacy policy](https://highkeeplabs.com/privacy/)
+- [Contact](https://highkeeplabs.com/report/): support@highkeeplabs.com

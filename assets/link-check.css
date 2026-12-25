@@ -1,0 +1,19 @@
+.lc-form { display: flex; gap: 10px; margin: 26px 0 12px; }
+.lc-form input { flex: 1; min-width: 0; padding: 16px 18px; border-radius: 12px; border: 1px solid #3a3350; background: var(--stone); color: var(--text); font: 400 17px/1.3 var(--body); }
+.lc-form input::placeholder { color: var(--dim); }
+.lc-form .btn { cursor: pointer; white-space: nowrap; }
+.lc-form .btn:disabled { opacity: .6; }
+.lc-try { color: var(--dim); font-size: 15px; }
+.lc-try button { padding: 3px 11px; margin-left: 4px; border: 1px solid var(--line); border-radius: 99px; background: none; color: var(--muted); font: inherit; cursor: pointer; }
+.lc-try button:hover { color: var(--text); border-color: var(--violet); }
+.lc-result { margin: 26px 0 0; padding: 24px 26px 12px; border: 1px solid var(--line); border-left-width: 5px; border-radius: 16px; background: var(--stone); }
+.lc-result h2 { margin: 0 0 4px; }
+.lc-host { color: var(--dim); overflow-wrap: anywhere; }
+.lc-result.good { border-left-color: var(--good); } .lc-result.good h2 { color: var(--good); }
+.lc-result.warn { border-left-color: #fbbf24; } .lc-result.warn h2 { color: #fbbf24; }
+.lc-result.bad { border-left-color: var(--bad); } .lc-result.bad h2 { color: var(--bad); }
+.lc .cta-box { margin-top: 18px; }
+.lc details { border-bottom: 1px solid var(--line); padding: 15px 0; }
+.lc summary { cursor: pointer; font-weight: 600; }
+.lc details p { margin: 10px 0 0; color: var(--muted); }
+@media (max-width: 640px) { .lc-form { flex-direction: column; } .lc-form .btn { justify-content: center; } }

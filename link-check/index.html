@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is This Link Safe? Free Link Checker | Highkeep</title>
+<meta name="description" content="Paste a link to see if it leads to a scam, phishing or fake site. Free, no sign-up, and the link never leaves your browser.">
+<link rel="canonical" href="https://highkeeplabs.com/link-check/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/link-check.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="Is This Link Safe? Free Link Checker">
+<meta property="og:description" content="Paste a link to see if it leads to a scam, phishing or fake site. Free, no sign-up, and the link never leaves your browser.">
+<meta property="og:url" content="https://highkeeplabs.com/link-check/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Highkeep Link Checker", "url": "https://highkeeplabs.com/link-check/", "description": "Paste a link to see if it leads to a scam, phishing or fake site. Free, no sign-up, and the link never leaves your browser.", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the link checker work?", "acceptedAnswer": {"@type": "Answer", "text": "It compares the address with a list of more than 270,000 known scam, phishing and malware sites that's refreshed every few hours. It also looks for fake copies of well-known sites, like dlscord-gift.com, even when they're brand new."}}, {"@type": "Question", "name": "Do you see the links I check?", "acceptedAnswer": {"@type": "Answer", "text": "No. The check runs in your browser, and the link itself is never sent to us or anyone else."}}, {"@type": "Question", "name": "It says no known threats. Is the link safe?", "acceptedAnswer": {"@type": "Answer", "text": "Probably, but no checker catches everything. If a message rushes you to log in, pay or download something, go to the site yourself instead of using the link."}}, {"@type": "Question", "name": "I already clicked a bad link. What now?", "acceptedAnswer": {"@type": "Answer", "text": "Opening a page is usually harmless on its own. If you typed a password, change it everywhere you use it. If you ran a download, scan your PC."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Link checker", "item": "https://highkeeplabs.com/link-check/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<h1>Is this link safe?</h1>
+<p class="lede">Paste it here to find out before you click.</p>
+<form id="lcForm" class="lc-form">
+  <input id="lcInput" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste a link" aria-label="Link to check" required>
+  <button id="lcGo" class="btn btn-main" type="submit">Check link</button>
+</form>
+<p class="lc-try">Try one: <button type="button" data-try="discord.com">discord.com</button> <button type="button" data-try="dlscord-gift.com">dlscord-gift.com</button></p>
+<noscript><p>The link checker needs JavaScript.</p></noscript>
+<section id="lcResult" class="lc-result" aria-live="polite" hidden></section>
+<aside id="lcMore" class="cta-box" hidden>
+<h2>Get this on every link, automatically</h2>
+<p>Highkeep marks links as safe or fake in Discord, Gmail and everywhere else, and stops scam sites before they load. Free for Windows 10 and 11.</p>
+<a class="btn btn-main" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a>
+</aside>
+<h2>Questions</h2>
+<details><summary>How does the link checker work?</summary><p>It compares the address with a list of more than 270,000 known scam, phishing and malware sites that's refreshed every few hours. It also looks for fake copies of well-known sites, like dlscord-gift.com, even when they're brand new.</p></details>
+<details><summary>Do you see the links I check?</summary><p>No. The check runs in your browser, and the link itself is never sent to us or anyone else.</p></details>
+<details><summary>It says no known threats. Is the link safe?</summary><p>Probably, but no checker catches everything. If a message rushes you to log in, pay or download something, go to the site yourself instead of using the link.</p></details>
+<details><summary>I already clicked a bad link. What now?</summary><p>Opening a page is usually harmless on its own. If you typed a password, change it everywhere you use it. If you ran a download, scan your PC.</p></details>
+<h2>Learn to spot them yourself</h2>
+<ul class="rel"><li><a href="/guides/is-this-link-safe/">How to check a link before you click</a></li><li><a href="/guides/discord-scams/">Common Discord scams and how to avoid them</a></li><li><a href="/password-check/">Has your password been leaked?</a></li></ul>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>
