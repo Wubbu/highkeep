@@ -1,0 +1,53 @@
+windows: Microsoft Windows Server 2025 Datacenter
+setup finished: True, exit code: 0
+--- setup: .write-test
+ok
+--- setup: highkeep.log
+--- setup: native-crash.log
+--- session: 2, signed-in:  USERNAME              SESSIONNAME        ID  STATE   IDLE TIME  LOGON TIME | >runneradmin           console             2  Active      none   12/26/2026 4:49 AM
+[04:51:30] after setup
+    MsMpEng 3980: 10 s, 197 MB
+    System 4: 9 s, 0 MB
+    explorer 6200: 5 s, 162 MB
+    WindowsTerminal 10068: 5 s, 85 MB
+    Registry 132: 4 s, 26 MB
+    svchost 5040: 3 s, 68 MB
+[04:52:15] 45 s later
+    MsMpEng 3980: 21 s, 172 MB
+    System 4: 10 s, 0 MB
+    Highkeep 6344: 9 s, 107 MB
+    WindowsTerminal 10068: 8 s, 85 MB
+    explorer 6200: 6 s, 163 MB
+    Registry 132: 4 s, 26 MB
+installed: True, version: 0.24.0
+program files: 65, not validly signed: 0 
+[04:52:17] signatures checked
+    MsMpEng 3980: 21 s, 172 MB
+    System 4: 10 s, 0 MB
+    Highkeep 6344: 9 s, 107 MB
+    WindowsTerminal 10068: 8 s, 85 MB
+    explorer 6200: 6 s, 163 MB
+    pwsh 3552: 4 s, 139 MB
+running: 3
+uninstall entry: 0.24.0
+tasks: Highkeep, Highkeep Guard
+setup folder left: False
+[04:52:18] tasks listed
+    MsMpEng 3980: 21 s, 172 MB
+    System 4: 10 s, 0 MB
+    Highkeep 6344: 9 s, 107 MB
+    WindowsTerminal 10068: 8 s, 85 MB
+    explorer 6200: 6 s, 163 MB
+    pwsh 3552: 5 s, 146 MB
+task Highkeep: state Running, last run 12/26/2026 04:51:30, result 267009, user runneradmin  Interactive
+task Highkeep Guard: state Ready, last run 11/30/1999 00:00:00, result 267011, user runneradmin  Interactive
+--- highkeep.log
+[2026-12-26 04:51:31] 2136 started 0.24.0 --tray
+--- native-crash.log
+[04:52:18] end
+    MsMpEng 3980: 21 s, 172 MB
+    System 4: 10 s, 0 MB
+    Highkeep 6344: 9 s, 107 MB
+    WindowsTerminal 10068: 8 s, 85 MB
+    explorer 6200: 6 s, 163 MB
+    pwsh 3552: 5 s, 148 MB
