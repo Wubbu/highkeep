@@ -9,6 +9,7 @@
 ## Pages
 - [Home and pricing](https://highkeeplabs.com/)
 - [Free link checker](https://highkeeplabs.com/link-check/): checks a link in the browser, the link is never sent anywhere
+- [Free scam message checker](https://highkeeplabs.com/message-check/): reads a pasted text, email or DM in the browser and says if it looks like a scam and why; the message is never sent anywhere
 - [Password leak check](https://highkeeplabs.com/password-check/)
 - [Guides about scams and fake downloads](https://highkeeplabs.com/guides/)
 - [Fake sites list](https://highkeeplabs.com/fake-sites/): known scam copies of Discord, Steam, PayPal and others, updated daily

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is This Text a Scam? Free Message Checker | Highkeep</title>
+<meta name="description" content="Paste a text, email or DM to see if it&#x27;s a scam, and why. Free, no sign-up, and your message never leaves your browser.">
+<link rel="canonical" href="https://highkeeplabs.com/message-check/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/message-check.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="Is This Text a Scam? Free Message Checker">
+<meta property="og:description" content="Paste a text, email or DM to see if it&#x27;s a scam, and why. Free, no sign-up, and your message never leaves your browser.">
+<meta property="og:url" content="https://highkeeplabs.com/message-check/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Highkeep Message Checker", "url": "https://highkeeplabs.com/message-check/", "description": "Paste a text, email or DM to see if it's a scam, and why. Free, no sign-up, and your message never leaves your browser.", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does it work?", "acceptedAnswer": {"@type": "Answer", "text": "It looks for the wording, links and pressure that scam messages share, learned from thousands of real scam texts that people reported. Links are also checked against a list of more than 270,000 dangerous sites."}}, {"@type": "Question", "name": "Do you see my message?", "acceptedAnswer": {"@type": "Answer", "text": "No. The check runs in your browser. Your message is never sent to us or anyone else."}}, {"@type": "Question", "name": "Can it be wrong?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A new kind of scam can get past it, and a real message can sound odd. If it's about money, a code or a login, contact the sender another way before you do anything."}}, {"@type": "Question", "name": "I already answered. What now?", "acceptedAnswer": {"@type": "Answer", "text": "If you paid or gave card details, call your bank right away. If you typed a password or shared a code, change that password now. If you installed something, scan your PC. In the US you can report it at ReportFraud.ftc.gov."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Message checker", "item": "https://highkeeplabs.com/message-check/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<h1>Is this message a scam?</h1>
+<p class="lede">Paste a text, email or DM to find out.</p>
+<form id="mcForm" class="mc-form">
+  <textarea id="mcInput" rows="6" maxlength="20000" spellcheck="false" placeholder="Paste the whole message, with any links" aria-label="Message to check" required></textarea>
+  <button id="mcGo" class="btn btn-main" type="submit">Check message</button>
+</form>
+<p class="lc-try">Try one: <button type="button" data-msg="USPS: Your package cannot be delivered because the address is incomplete. Update it within 24 hours: https://usps.com-parcel-help.top/us">Delivery</button> <button type="button" data-msg="Hi mum, I dropped my phone in the sink, this is my new number. Can you text me on WhatsApp? I need help paying a bill today">New number</button> <button type="button" data-msg="Hello, I&#x27;m Sara from HR. We have a remote part-time job, 60 minutes a day, earn $200-$500 daily. Interested? Contact me on WhatsApp">Job offer</button></p>
+<noscript><p>The message checker needs JavaScript.</p></noscript>
+<section id="mcResult" class="lc-result" aria-live="polite" hidden></section>
+<aside id="mcMore" class="cta-box" hidden>
+<h2>Stop scam sites before they load</h2>
+<p>Highkeep marks links as safe or fake in Discord, Gmail and everywhere else, and blocks scam sites. Free for Windows 10 and 11.</p>
+<a class="btn btn-main" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a>
+</aside>
+<h2>Scam messages people get most</h2>
+<dl class="mc-common">
+<dt>Your package can&#x27;t be delivered</dt><dd>It wants a small fee or your address, on a fake USPS, FedEx or Royal Mail page that takes your card details.</dd>
+<dt>You have an unpaid toll</dt><dd>It names a few dollars and a big late fee. The link isn&#x27;t the toll company&#x27;s.</dd>
+<dt>Your account is locked</dt><dd>It copies your bank, PayPal, Apple or Netflix and sends you to a fake sign-in page.</dd>
+<dt>Hi mum, this is my new number</dt><dd>Someone pretends to be your child, then asks you to pay a bill.</dd>
+<dt>Easy remote job, $300 a day</dt><dd>First you&#x27;re paid a little. Then you have to pay in to get the rest out.</dd>
+<dt>Can you send me the code?</dt><dd>The code opens your own account, and the friend asking may have lost theirs.</dd>
+</dl>
+<h2>Questions</h2>
+<details><summary>How does it work?</summary><p>It looks for the wording, links and pressure that scam messages share, learned from thousands of real scam texts that people reported. Links are also checked against a list of more than 270,000 dangerous sites.</p></details>
+<details><summary>Do you see my message?</summary><p>No. The check runs in your browser. Your message is never sent to us or anyone else.</p></details>
+<details><summary>Can it be wrong?</summary><p>Yes. A new kind of scam can get past it, and a real message can sound odd. If it&#x27;s about money, a code or a login, contact the sender another way before you do anything.</p></details>
+<details><summary>I already answered. What now?</summary><p>If you paid or gave card details, call your bank right away. If you typed a password or shared a code, change that password now. If you installed something, scan your PC. In the US you can report it at ReportFraud.ftc.gov.</p></details>
+<h2>More free checks</h2>
+<ul class="rel"><li><a href="/link-check/">Is this link safe?</a></li><li><a href="/password-check/">Was my password leaked?</a></li><li><a href="/guides/discord-scams/">Common Discord scams and how to avoid them</a></li><li><a href="/guides/tech-support-scams/">Tech support scams</a></li></ul>
+<p class="lc-host mc-credit">Trained on the open <a href="https://doi.org/10.1145/3730567.3764431" rel="noopener">smishing reports dataset</a> by Agarwal, Papasavva, Suarez-Tangil and Vasek (CC BY 4.0).</p>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>
