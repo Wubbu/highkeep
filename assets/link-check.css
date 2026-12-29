@@ -36,3 +36,14 @@
 .inv-code .btn { cursor: pointer; }
 .inv-steps li { margin: 8px 0; }
 @media (max-width: 640px) { .mc-form .btn { justify-self: stretch; justify-content: center; } }
+/* is it safe? */
+.is-v { padding-bottom: 20px; margin-bottom: 16px; } .is-v p { margin: 6px 0 0; font-size: 19px; line-height: 1.5; }
+.is-key { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--muted); font-size: 15px; }
+.is-key span::before, .is-list a::before { content: ""; flex: none; display: inline-block; width: 9px; height: 9px; margin-right: 10px; border-radius: 50%; background: var(--good); }
+.is-key .warn::before, .is-list .warn::before { background: #fbbf24; } .is-key .bad::before, .is-list .bad::before { background: var(--bad); }
+.is-g h2 { margin: 30px 0 10px; font-size: 21px; } .is-g[hidden] { display: none; }
+.is-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.is-list li { margin: 0; } .is-list li[hidden] { display: none; }
+.is-list a { display: flex; align-items: center; height: 100%; box-sizing: border-box; padding: 11px 15px; border: 1px solid var(--line); border-radius: 12px; background: var(--stone); color: var(--text); text-decoration: none; }
+.is-list a:hover { border-color: var(--violet); }
+.is-src { font-size: 15px; }
