@@ -1,4 +1,33 @@
 "use strict";
+// Prices that change on a set day, and partner links (?via=name). Only the partner's name is kept, for 60 days, and it goes along with an order.
+(() => {
+  const CHANGE = Date.UTC(2027, 3, 1, 7);                     // April 1, 2027, midnight on the US west coast: Lifetime goes from $49.99 to $69.99
+  const all = (q) => document.querySelectorAll(q);
+  if (Date.now() >= CHANGE) {
+    all("[data-from]").forEach((e) => { e.textContent = e.dataset.from; });
+    all("[data-href-from]").forEach((a) => { a.href = a.dataset.hrefFrom; });
+  }
+  const NAME = /^[a-z0-9][a-z0-9-]{1,29}$/, asked = new URLSearchParams(location.search);
+  let via = (asked.get("via") || "").toLowerCase();
+  try {
+    if (NAME.test(via)) localStorage.setItem("hk-via", JSON.stringify([via, Date.now()]));
+    else {
+      const [name, when] = JSON.parse(localStorage.getItem("hk-via") || "[]");
+      via = NAME.test(name || "") && Date.now() - when < 60 * 864e5 ? name : "";
+      if (!via) localStorage.removeItem("hk-via");
+    }
+  } catch { if (!NAME.test(via)) via = ""; }
+  const buy = (href) => {
+    const u = new URL(href);
+    if (via) u.searchParams.set("reference_id", via);
+    if (asked.get("from") === "app") u.searchParams.set("utm_source", "app");
+    return u.href;
+  };
+  all('a[href^="https://buy.polar.sh/"]').forEach((a) => { a.href = buy(a.href); });
+  // /buy/?plan=yearly, opened by the app: straight on to the checkout
+  const plan = asked.get("plan"), go = location.pathname.startsWith("/buy") && /^(monthly|yearly|lifetime)$/.test(plan || "") && document.querySelector(`[data-plan="${plan}"]`);
+  if (go) location.replace(go.href);
+})();
 // After a click on Download: three short steps in a small window. On a Mac or tablet: how to get it onto a PC instead.
 (() => {
   const T = {

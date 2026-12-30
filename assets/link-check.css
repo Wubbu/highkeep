@@ -47,3 +47,25 @@
 .is-list a { display: flex; align-items: center; height: 100%; box-sizing: border-box; padding: 11px 15px; border: 1px solid var(--line); border-radius: 12px; background: var(--stone); color: var(--text); text-decoration: none; }
 .is-list a:hover { border-color: var(--violet); }
 .is-src { font-size: 15px; }
+/* comparisons, partners, buy */
+.tw { overflow-x: auto; margin: 26px 0; border: 1px solid var(--line); border-radius: 14px; background: var(--stone); }
+.cmp { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.cmp th, .cmp td { padding: 13px 16px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.cmp thead th { border-top: 0; color: var(--text); font-weight: 700; }
+.cmp tbody th { font-weight: 600; color: var(--muted); }
+.cmp td b { color: var(--good); }
+.nums tbody th { white-space: nowrap; color: var(--text); font-family: var(--code); font-size: 14.5px; }
+.nums tr:target { background: rgba(251, 191, 36, .12); }
+.note { padding: 14px 18px; border-left: 4px solid #fbbf24; border-radius: 10px; background: rgba(251, 191, 36, .07); }
+.pick3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 28px 0 18px; }
+.pick3 > div { display: flex; flex-direction: column; padding: 22px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--stone); }
+.pick3 .best { border-color: rgba(139, 92, 246, .7); background: rgba(124, 58, 237, .13); }
+.pick3 h2 { margin: 0 0 8px; font-size: 19px; }
+.pick3 .pr { margin: 0; color: var(--muted); } .pick3 .pr b { display: block; font-size: 32px; line-height: 1.2; color: var(--text); }
+.pick3 p { margin: 6px 0 18px; font-size: 15px; color: var(--muted); }
+.pick3 .btn { margin-top: auto; justify-content: center; border: 1px solid rgba(255, 255, 255, .16); }
+.pick3 .btn-main { border-color: transparent; }
+.two { columns: 2; } .two li { break-inside: avoid; }
+@media (max-width: 640px) { .pick3 { grid-template-columns: 1fr; } .two { columns: 1; } .cmp th, .cmp td { padding: 11px 12px; }
+  .nums thead { display: none; } .nums tr { display: grid; grid-template-columns: auto 1fr; border-top: 1px solid var(--line); } .nums tr:first-child { border-top: 0; }
+  .nums tbody th, .nums tbody td { border: 0; padding: 11px 12px 2px; } .nums tbody td:last-child { grid-column: 1 / -1; padding: 0 12px 11px; color: var(--muted); font-size: 14.5px; } }

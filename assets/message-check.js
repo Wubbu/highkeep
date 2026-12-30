@@ -114,6 +114,9 @@ function lookalike(host) {
 // Each kind of scam: what it's called, what has to be in the message (all of "need", each a list of alternatives), what the trick is, what to do.
 const NOTE = "Go to the company's own site or app yourself. Don't use the link or number in the message.";
 const KINDS = [
+  { id: "number", name: "a known fake support number", strong: true,       // the list on /guides/fake-antivirus-support-numbers/
+    need: [/(^|\D)(202\D{0,3}960\D{0,3}2084|800\D{0,3}340\D{0,3}4278|816\D{0,3}309\D{0,3}4401|833\D{0,3}201\D{0,3}7462|833\D{0,3}204\D{0,3}1591|833\D{0,3}319\D{0,3}6690|833\D{0,3}631\D{0,3}3616|833\D{0,3}743\D{0,3}5300|844\D{0,3}274\D{0,3}0939|844\D{0,3}439\D{0,3}2211|855\D{0,3}574\D{0,3}4313|855\D{0,3}737\D{0,3}0477|855\D{0,3}773\D{0,3}6969|856\D{0,3}366\D{0,3}8350|864\D{0,3}205\D{0,3}3604|866\D{0,3}450\D{0,3}2129|877\D{0,3}698\D{0,3}8051|888\D{0,3}249\D{0,3}1544|888\D{0,3}276\D{0,3}8917|888\D{0,3}333\D{0,3}6834|888\D{0,3}808\D{0,3}1486|888\D{0,3}843\D{0,3}6040|888\D{0,3}927\D{0,3}2595|888\D{0,3}991\D{0,3}8250)(?!\d)/],
+    why: "This phone number was posted under a company's name that it doesn't belong to.", todo: "Don't call it. Type the company's address yourself and look for Contact." },
   { id: "paste", name: "a fake \"verify you're human\" trick", strong: true,
     need: [/\b(win(dows)?(\s*key)?\s*\+?\s*r\b|run dialog|powershell|mshta|terminal|command prompt)/, /\b(paste|ctrl\s*\+?\s*v|press enter|hit enter|verif|captcha|robot|human)/],
     why: "It gets you to run a command. No real website needs that.", todo: "Don't paste anything. If you already did, scan your PC and change your passwords." },

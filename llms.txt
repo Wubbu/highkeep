@@ -3,7 +3,7 @@
 > Free antivirus for Windows 10 and 11 that stops viruses, blocks scam sites and ads, and shows which links are safe before you click. Made by Highkeep Labs. Runs next to Microsoft Defender.
 
 - Free, no time limit: virus scans, live protection, scam site and ad blocker, link checker, safer Windows settings, password vault. No account, no ads.
-- Pro ($3.99 a month or $29.99 a year or $49.99 once (lifetime), 14-day free trial, 3 PCs): restores files after ransomware, stops password stealers and keyloggers, camera and mic guard, asks before unknown programs run, fake CAPTCHA guard, startup watch, weekly password leak check.
+- Pro ($3.99 a month or $29.99 a year or $49.99 once (lifetime; $69.99 from April 1, 2027), 14-day free trial, 30-day refunds, 3 PCs): restores files after ransomware, stops password stealers and keyloggers, camera and mic guard, asks before unknown programs run, fake CAPTCHA guard, startup watch, weekly password leak check.
 - Limits: no antivirus catches everything, and Highkeep has not been tested by an independent lab yet.
 
 ## Pages
@@ -17,3 +17,8 @@
 - [Is Highkeep safe?](https://highkeeplabs.com/guides/is-highkeep-safe/): how to check it yourself
 - [Privacy policy](https://highkeeplabs.com/privacy/)
 - [Contact](https://highkeeplabs.com/report/): support@highkeeplabs.com
+- [Highkeep compared with Norton, McAfee, Malwarebytes and Microsoft Defender](https://highkeeplabs.com/compare/): first-year and renewal prices, and what each does better
+- [Antivirus without a subscription](https://highkeeplabs.com/antivirus-without-subscription/)
+- [Fake antivirus support phone numbers](https://highkeeplabs.com/guides/fake-antivirus-support-numbers/): the numbers and where they were posted
+- [Cancel McAfee](https://highkeeplabs.com/guides/cancel-mcafee/) and [cancel Norton](https://highkeeplabs.com/guides/cancel-norton/) without a phone call
+- [Partner program](https://highkeeplabs.com/partners/): 30% of the first payment
