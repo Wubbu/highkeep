@@ -4,6 +4,7 @@
 
 - Free, no time limit: virus scans, live protection, scam site and ad blocker, link checker, safer Windows settings, password vault. No account, no ads.
 - Pro ($3.99 a month or $29.99 a year or $49.99 once (lifetime; $69.99 from April 1, 2027), 14-day free trial, 30-day refunds, 3 PCs): restores files after ransomware, stops password stealers and keyloggers, camera and mic guard, asks before unknown programs run, fake CAPTCHA guard, startup watch, weekly password leak check.
+- Install: https://highkeeplabs.com or `winget install HighkeepLabs.Highkeep`
 - Limits: no antivirus catches everything, and Highkeep has not been tested by an independent lab yet.
 
 ## Pages

@@ -2,7 +2,7 @@
 
 Free antivirus for Windows 10 and 11 that stops viruses, blocks scam sites and ads, and shows which links are safe before you click.
 
-**Download: https://highkeeplabs.com**
+**Download: https://highkeeplabs.com** or `winget install HighkeepLabs.Highkeep`
 
 ![The Highkeep app](assets/app-home.webp)
 

@@ -40,6 +40,8 @@
 <p>Right-click <code>HighkeepSetup.exe</code>, open <b>Properties</b>, then <b>Digital Signatures</b>. The signature shows the file comes from us and nobody changed it. Microsoft checked our identity before we could sign.</p>
 <h2>It's the same file for everyone</h2>
 <p>The current installer's SHA-256 is <code>8fbdbfc1fa041c4dc673063bba74bcb4fe036fd35122b7b13c01c66f727137dd</code>. In PowerShell, <code>Get-FileHash HighkeepSetup.exe</code> shows the number of your copy.</p>
+<h2>It's in Microsoft's app catalog</h2>
+<p>You can also install it with winget, the package manager that comes with Windows: <code>winget install HighkeepLabs.Highkeep</code>. Microsoft's checks run on every version there. That's no seal of approval, but it's one more look.</p>
 <h2>What it sends</h2>
 <p>It downloads updates and scam lists, and checks your license if you have Pro. It never uploads your files, your browsing or your passwords. If you check an email address for leaks, that address goes to the free service that answers. There's no account. The <a href="/privacy/">privacy policy</a> lists every connection.</p>
 <h2>Why Windows may warn you</h2>
