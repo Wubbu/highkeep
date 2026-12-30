@@ -7,12 +7,12 @@
     "published": "2026-11-12T08:27:04Z",
     "notes": "Safer password vault (locks when your PC locks or sleeps, harder to crack) and a new update signing key.",
     "v2": {
-        "version": "0.25.4",
+        "version": "0.26.0",
         "runtime": "py312-qt612-r1",
-        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.25.4.hkupdate",
-        "sha256": "dd02838021f1341e8730cad8500fdeb21a7e25fc150c7db1d8d2a364a90d755d",
+        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.26.0.hkupdate",
+        "sha256": "03b1fa123d22205f61b9f4d134514f88ff4c929bc27d30647c45c5f89f5f756c",
         "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
-        "published": "2026-12-30T02:07:22Z",
-        "notes": "Repeat quick scans take about a minute instead of over an hour. Highkeep now shows which file it found and where, keeps it on Home until you decide, and background scans wait for you instead of starting over."
+        "published": "2026-12-30T02:44:27Z",
+        "notes": "30 days to get your money back, and a short weekly summary of what was blocked."
     }
 }
