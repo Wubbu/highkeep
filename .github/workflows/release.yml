@@ -19,7 +19,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Create the release
         run: |
           v=$(python3 -c "import json; print(json.load(open('update.json'))['v2']['version'])")
