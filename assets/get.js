@@ -24,6 +24,7 @@
     return u.href;
   };
   all('a[href^="https://buy.polar.sh/"]').forEach((a) => { a.href = buy(a.href); });
+  const print = document.getElementById("print"); if (print) print.onclick = () => window.print();
   // /buy/?plan=yearly, opened by the app: straight on to the checkout
   const plan = asked.get("plan"), go = location.pathname.startsWith("/buy") && /^(monthly|yearly|lifetime)$/.test(plan || "") && document.querySelector(`[data-plan="${plan}"]`);
   if (go) location.replace(go.href);

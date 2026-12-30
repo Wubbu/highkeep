@@ -66,6 +66,20 @@
 .pick3 .btn { margin-top: auto; justify-content: center; border: 1px solid rgba(255, 255, 255, .16); }
 .pick3 .btn-main { border-color: transparent; }
 .two { columns: 2; } .two li { break-inside: avoid; }
-@media (max-width: 640px) { .pick3 { grid-template-columns: 1fr; } .two { columns: 1; } .cmp th, .cmp td { padding: 11px 12px; }
+.six { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; counter-reset: n; }
+.six li { counter-increment: n; margin: 0; padding: 16px 18px 16px 58px; position: relative; border: 1px solid var(--line); border-radius: 14px; background: var(--stone); }
+.six li::before { content: counter(n); position: absolute; left: 16px; top: 16px; width: 28px; height: 28px; border-radius: 9px; background: #7c3aed; color: #fff; font-weight: 700; display: grid; place-items: center; }
+.six b { display: block; margin-bottom: 4px; }
+.now { margin: 18px 0; padding: 4px 20px 6px; border-radius: 14px; border: 1px solid rgba(251, 191, 36, .5); background: rgba(251, 191, 36, .08); } .now h2 { margin: 12px 0 0; font-size: 21px; }
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff !important; color: #000 !important; } body::before, body::after { display: none !important; }
+  header, nav, footer, .crumbs, .noprint { display: none !important; }
+  main, .sheet { max-width: none !important; padding: 0 !important; margin: 0 !important; }
+  .sheet h1 { font-size: 42px; color: #000 !important; background: none !important; -webkit-text-fill-color: #000; } .sheet .lede, .sheet p, .sheet li, .sheet b, .sheet h2 { color: #000 !important; }
+  .six { gap: 10px; } .six li { background: none; border: 1.5px solid #000; font-size: 17px; line-height: 1.4; break-inside: avoid; } .six li::before { background: #000; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .now { border: 2.5px solid #000; background: none; }
+}
+@media (max-width: 640px) { .six { grid-template-columns: 1fr; } .pick3 { grid-template-columns: 1fr; } .two { columns: 1; } .cmp th, .cmp td { padding: 11px 12px; }
   .nums thead { display: none; } .nums tr { display: grid; grid-template-columns: auto 1fr; border-top: 1px solid var(--line); } .nums tr:first-child { border-top: 0; }
   .nums tbody th, .nums tbody td { border: 0; padding: 11px 12px 2px; } .nums tbody td:last-child { grid-column: 1 / -1; padding: 0 12px 11px; color: var(--muted); font-size: 14.5px; } }
