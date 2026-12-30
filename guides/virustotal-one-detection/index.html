@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VirusTotal Shows 1 or 2 Detections: Is the File Safe?</title>
+<meta name="description" content="One or two scanners on VirusTotal say &quot;trojan&quot; and 60 say nothing. How to read the result, which names mean a guess, and what to check.">
+<link rel="canonical" href="https://highkeeplabs.com/guides/virustotal-one-detection/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="VirusTotal Shows 1 or 2 Detections: Is the File Safe?">
+<meta property="og:description" content="One or two scanners on VirusTotal say &quot;trojan&quot; and 60 say nothing. How to read the result, which names mean a guess, and what to check.">
+<meta property="og:url" content="https://highkeeplabs.com/guides/virustotal-one-detection/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "VirusTotal Shows 1 or 2 Detections: Is the File Safe?", "description": "One or two scanners on VirusTotal say \"trojan\" and 60 say nothing. How to read the result, which names mean a guess, and what to check.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://highkeeplabs.com/guides/virustotal-one-detection/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://highkeeplabs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "VirusTotal detections", "item": "https://highkeeplabs.com/guides/virustotal-one-detection/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many detections are too many?", "acceptedAnswer": {"@type": "Answer", "text": "There's no fixed number. From about five, with names that match each other, don't open the file."}}, {"@type": "Question", "name": "Can other people see what I upload?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Files you upload can be passed on to security companies. Never upload private documents."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>VirusTotal detections</span></p>
+<h1>VirusTotal shows 1 or 2 detections. Is the file safe?</h1>
+<p class="lede">Probably, if it comes from its maker and the names are only guesses. But one hit can also be the first to notice something new. Three checks tell you more.</p>
+<h2>1. Read the names</h2>
+<div class="tw"><table class="cmp"><thead><tr><th></th><th>What it means</th></tr></thead><tbody><tr><th>Generic, Gen, Heur, ML, AI, Suspicious, Score</th><td>A guess by software</td></tr><tr><th>Not-a-virus, PUA, PUP, Riskware</th><td>Unwanted, not a virus</td></tr><tr><th>Lumma, RedLine, Vidar, AsyncRAT, Agent Tesla</th><td>A known password stealer or remote control tool. Take one hit seriously</td></tr></tbody></table></div>
+<p>Not sure about a name? <a href="/virus-alerts/"><b>Paste it here</b></a>.</p>
+<h2>2. Look at "First submission"</h2>
+<p>It's on the Details page. A file that VirusTotal has known for years with one hit is most likely fine. A file first seen today deserves more care: scanners need time. Look again tomorrow with <b>Reanalyze</b>.</p>
+<h2>3. Check the signature and the source</h2>
+<p>Under Details you'll also see who signed the file. It should be the maker's name. And the file should come from the maker's own site, not from a search ad or a video description.</p>
+<h2>We know this from our own program</h2>
+<p>When we released Highkeep, a few of the 60 or more scanners called the installer a trojan. We reported it. Ikarus and Microsoft looked at the file we sent, found nothing wrong and removed their alerts for it. A new version can bring the same guess back. That's normal for a young program. <a href="/guides/is-highkeep-safe/">See our own result</a></p>
+<h2>The other way round</h2>
+<p>0 detections isn't proof either. New malware is often unknown for the first hours or days.</p>
+<aside class="cta-box">
+<h2>Get a second opinion</h2>
+<p>Highkeep scans your PC next to Microsoft Defender, so you don't have to remove anything. The scan is free and needs no account.</p>
+<a class="btn btn-main only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a><a class="btn btn-main only-phone" href="mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com">Send it to my PC</a>
+</aside>
+<p class="is-src">Checked December 2026. Sources: <a href="https://docs.virustotal.com/docs/how-it-works" rel="noopener nofollow">VirusTotal: how it works</a>, <a href="https://learn.microsoft.com/en-us/defender-xdr/malware-naming" rel="noopener nofollow">Microsoft: how malware is named</a>. Something wrong? <a href="/report/">Tell us</a>.</p>
+<h2>Questions</h2>
+<details><summary>How many detections are too many?</summary><p>There's no fixed number. From about five, with names that match each other, don't open the file.</p></details>
+<details><summary>Can other people see what I upload?</summary><p>Yes. Files you upload can be passed on to security companies. Never upload private documents.</p></details>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>

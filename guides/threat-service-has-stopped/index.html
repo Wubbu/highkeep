@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&quot;Threat Service Has Stopped. Restart It Now&quot;: How to Fix It</title>
+<meta name="description" content="Windows Security says the threat service has stopped and Restart now does nothing? The usual cause is another antivirus. Fix it step by step.">
+<link rel="canonical" href="https://highkeeplabs.com/guides/threat-service-has-stopped/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="&quot;Threat Service Has Stopped. Restart It Now&quot;: How to Fix It">
+<meta property="og:description" content="Windows Security says the threat service has stopped and Restart now does nothing? The usual cause is another antivirus. Fix it step by step.">
+<meta property="og:url" content="https://highkeeplabs.com/guides/threat-service-has-stopped/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "\"Threat Service Has Stopped. Restart It Now\": How to Fix It", "description": "Windows Security says the threat service has stopped and Restart now does nothing? The usual cause is another antivirus. Fix it step by step.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://highkeeplabs.com/guides/threat-service-has-stopped/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://highkeeplabs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Threat service has stopped", "item": "https://highkeeplabs.com/guides/threat-service-has-stopped/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Am I protected right now?", "acceptedAnswer": {"@type": "Answer", "text": "Not by Defender. Don't open downloads or attachments until it runs again."}}, {"@type": "Question", "name": "Does Highkeep cause this?", "acceptedAnswer": {"@type": "Answer", "text": "No. Highkeep runs next to Defender and doesn't switch it off."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>Threat service has stopped</span></p>
+<h1>"Threat service has stopped. Restart it now."</h1>
+<p class="lede">Microsoft Defender isn't running. The usual reason is another antivirus, or what's left of one you removed.</p>
+<h2>Try these in order</h2>
+<ol>
+<li><b>Click "Restart now"</b>, then restart the PC. Sometimes that's all.</li>
+<li><b>Remove the other antivirus completely.</b> Uninstall it in Settings, Apps, and then run its maker's own cleanup tool. McAfee, Norton, Avast and others have one. <a href="/guides/cancel-mcafee/">McAfee</a> and <a href="/guides/cancel-norton/">Norton</a> step by step.</li>
+<li><b>Run Windows Update</b> until nothing is left, and restart.</li>
+<li><b>Check for malware.</b> Some malware turns Defender off. Microsoft's free <a href="https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download" rel="noopener">Safety Scanner</a> works even when Defender doesn't.</li>
+<li><b>Look for a rule that keeps it off.</b> Right-click Start, open Terminal (Admin), and run this. It deletes the rules that switch Defender off. Don't do it on a work PC.<br><code>reg delete "HKLM\SOFTWARE\Policies\Microsoft\Windows Defender" /f</code><br>"Unable to find" only means that there was no such rule. Restart afterwards.</li>
+<li><b>Repair Windows files.</b> In the same window, run these one after the other:<br><code>DISM /Online /Cleanup-Image /RestoreHealth</code><br><code>sfc /scannow</code></li>
+</ol>
+<p class="note"><b>Use another antivirus on purpose?</b> Then this is normal. Windows switches Defender off as long as the other one is in charge.</p>
+<aside class="cta-box">
+<h2>Get a second opinion</h2>
+<p>Highkeep scans your PC next to Microsoft Defender, so you don't have to remove anything. The scan is free and needs no account.</p>
+<a class="btn btn-main only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a><a class="btn btn-main only-phone" href="mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com">Send it to my PC</a>
+</aside>
+<p class="is-src">Checked December 2026. Sources: <a href="https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-service-startup-problems" rel="noopener nofollow">Microsoft: Defender service won&#x27;t start</a>, <a href="https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download" rel="noopener nofollow">Microsoft: Safety Scanner</a>. Something wrong? <a href="/report/">Tell us</a>.</p>
+<h2>Questions</h2>
+<details><summary>Am I protected right now?</summary><p>Not by Defender. Don't open downloads or attachments until it runs again.</p></details>
+<details><summary>Does Highkeep cause this?</summary><p>No. Highkeep runs next to Defender and doesn't switch it off.</p></details>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>

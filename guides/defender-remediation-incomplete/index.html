@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&quot;Remediation Incomplete&quot; in Windows Defender: How to Fix It</title>
+<meta name="description" content="Defender found a threat but couldn&#x27;t finish removing it. What &quot;Remediation incomplete&quot; means and how to finish the job in four steps.">
+<link rel="canonical" href="https://highkeeplabs.com/guides/defender-remediation-incomplete/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="&quot;Remediation Incomplete&quot; in Windows Defender: How to Fix It">
+<meta property="og:description" content="Defender found a threat but couldn&#x27;t finish removing it. What &quot;Remediation incomplete&quot; means and how to finish the job in four steps.">
+<meta property="og:url" content="https://highkeeplabs.com/guides/defender-remediation-incomplete/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "\"Remediation Incomplete\" in Windows Defender: How to Fix It", "description": "Defender found a threat but couldn't finish removing it. What \"Remediation incomplete\" means and how to finish the job in four steps.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://highkeeplabs.com/guides/defender-remediation-incomplete/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://highkeeplabs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Remediation incomplete", "item": "https://highkeeplabs.com/guides/defender-remediation-incomplete/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my PC still infected?", "acceptedAnswer": {"@type": "Answer", "text": "Possibly, until a scan comes back clean. Don't sign in to your bank on that PC before then."}}, {"@type": "Question", "name": "What does \"abandoned\" mean?", "acceptedAnswer": {"@type": "Answer", "text": "Defender gave up on that file, often because it was already gone. Check the folder and scan again."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>Remediation incomplete</span></p>
+<h1>"Remediation incomplete" in Windows Defender</h1>
+<p class="lede">It means Defender began to remove a threat and couldn't finish. Most of the time a restart or an offline scan does the rest.</p>
+<h2>Finish the job</h2>
+<ol>
+<li><b>Open the entry.</b> Windows Security, Virus &amp; threat protection, Protection history. Click it to see the file and what Defender wants you to do. Note the folder.</li>
+<li><b>Restart the PC</b> and scan again. A file that's in use can only be removed after a restart.</li>
+<li><b>Run the offline scan.</b> Under Scan options, choose Microsoft Defender Antivirus (offline scan). It runs before Windows starts, so malware can't defend itself. Save your work first. It takes about 15 minutes.</li>
+<li><b>Look at the folder you noted.</b> Is it inside a ZIP, an ISO, a backup or a USB drive? Defender often can't remove one file from those. Delete the whole archive yourself.</li>
+</ol>
+<h2>The scans are clean, but the message stays</h2>
+<p>Then it's most likely an old entry. Protection history keeps events for two weeks. If the file is gone and two scans find nothing, you can wait for the entry to disappear.</p>
+<h2>What was found?</h2>
+<p>The name tells you how serious it is. <a href="/virus-alerts/"><b>Paste it here</b></a> to see what it means.</p>
+<aside class="cta-box">
+<h2>Get a second opinion</h2>
+<p>Highkeep scans your PC next to Microsoft Defender, so you don't have to remove anything. The scan is free and needs no account.</p>
+<a class="btn btn-main only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a><a class="btn btn-main only-phone" href="mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com">Send it to my PC</a>
+</aside>
+<p class="is-src">Checked December 2026. Sources: <a href="https://support.microsoft.com/en-us/windows/protection-history-f1e5fd95-09b4-46d1-b8c7-1059a1e09708" rel="noopener nofollow">Microsoft: Protection history</a>, <a href="https://support.microsoft.com/en-us/windows/help-protect-my-pc-with-microsoft-defender-offline-9306d528-64bf-4668-5b80-ff533f183d6c" rel="noopener nofollow">Microsoft: Defender offline scan</a>. Something wrong? <a href="/report/">Tell us</a>.</p>
+<h2>Questions</h2>
+<details><summary>Is my PC still infected?</summary><p>Possibly, until a scan comes back clean. Don't sign in to your bank on that PC before then.</p></details>
+<details><summary>What does &quot;abandoned&quot; mean?</summary><p>Defender gave up on that file, often because it was already gone. Check the folder and scan again.</p></details>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>

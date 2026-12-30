@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&quot;Your IT Administrator Has Limited Access&quot; on a Home PC</title>
+<meta name="description" content="Windows Security says your IT administrator has limited access, but it&#x27;s your own PC? Four causes and how to fix each one.">
+<link rel="canonical" href="https://highkeeplabs.com/guides/it-administrator-has-limited-access/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="&quot;Your IT Administrator Has Limited Access&quot; on a Home PC">
+<meta property="og:description" content="Windows Security says your IT administrator has limited access, but it&#x27;s your own PC? Four causes and how to fix each one.">
+<meta property="og:url" content="https://highkeeplabs.com/guides/it-administrator-has-limited-access/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "\"Your IT Administrator Has Limited Access\" on a Home PC", "description": "Windows Security says your IT administrator has limited access, but it's your own PC? Four causes and how to fix each one.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://highkeeplabs.com/guides/it-administrator-has-limited-access/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://highkeeplabs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "IT administrator message", "item": "https://highkeeplabs.com/guides/it-administrator-has-limited-access/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is someone else controlling my PC?", "acceptedAnswer": {"@type": "Answer", "text": "The message alone doesn't mean that. It appears for a switched-off page, whoever switched it off."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>IT administrator message</span></p>
+<h1>"Your IT administrator has limited access to some areas of this app"</h1>
+<p class="lede">You see this on your own PC when something has switched a part of Windows Security off. No real administrator is involved.</p>
+<h2>The four causes</h2>
+<ol>
+<li><b>Another antivirus is installed.</b> It takes over, and Windows hides those pages. If you want Defender back, uninstall it and run its maker's cleanup tool.</li>
+<li><b>A work or school account is connected.</b> Its rules apply to your PC, too. Settings, Accounts, Access work or school, then disconnect it if you no longer need it.</li>
+<li><b>A tool changed a rule.</b> "Debloat" and privacy tools, scripts and cracks do that. Right-click Start, open Terminal (Admin), and run this. Don't do it on a work PC.<br><code>reg delete "HKLM\SOFTWARE\Policies\Microsoft\Windows Defender" /f</code><br>"Unable to find" only means that there was no such rule. Restart afterwards.</li>
+<li><b>Malware did it.</b> If you know of no tool that could have, run Microsoft's free <a href="https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download" rel="noopener">Safety Scanner</a> or another scanner before you go on.</li>
+</ol>
+<h2>Afterwards</h2>
+<p>Open Virus &amp; threat protection and check that Real-time protection and <b>Tamper Protection</b> are on. Tamper Protection stops programs from switching Defender off again.</p>
+<aside class="cta-box">
+<h2>Get a second opinion</h2>
+<p>Highkeep scans your PC next to Microsoft Defender, so you don't have to remove anything. The scan is free and needs no account.</p>
+<a class="btn btn-main only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a><a class="btn btn-main only-phone" href="mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com">Send it to my PC</a>
+</aside>
+<p class="is-src">Checked December 2026. Sources: <a href="https://learn.microsoft.com/en-us/answers/a/6610096" rel="noopener nofollow">Microsoft Q&amp;A: the causes</a>, <a href="https://learn.microsoft.com/en-us/answers/questions/5931988/microsoft-defender-not-activating-for-virus-protec" rel="noopener nofollow">Microsoft Q&amp;A: switched off by a rule</a>, <a href="https://learn.microsoft.com/defender-endpoint/prevent-changes-to-security-settings-with-tamper-protection" rel="noopener nofollow">Microsoft: Tamper Protection</a>. Something wrong? <a href="/report/">Tell us</a>.</p>
+<h2>Questions</h2>
+<details><summary>Is someone else controlling my PC?</summary><p>The message alone doesn't mean that. It appears for a switched-off page, whoever switched it off.</p></details>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>

@@ -10,6 +10,8 @@
 - [Home and pricing](https://highkeeplabs.com/)
 - [Free link checker](https://highkeeplabs.com/link-check/): checks a link in the browser, the link is never sent anywhere
 - [Free scam message checker](https://highkeeplabs.com/message-check/): reads a pasted text, email or DM in the browser and says if it looks like a scam and why; the message is never sent anywhere
+- [What does this virus alert mean?](https://highkeeplabs.com/virus-alerts/): explains names like Trojan:Win32/Wacatac.B!ml, IDP.Generic, PUA:Win32/Packunwan or VulnerableDriver:WinNT/Winring0 and says if it's a real virus, a guess or just unwanted
+- [Free second opinion scan](https://highkeeplabs.com/second-opinion-scan/)
 - [Is it safe?](https://highkeeplabs.com/is-it-safe/): short answers about 100 PC programs, game tools and mods (Feather Client, Bloxstrap, Vencord, JDownloader, HWMonitor and more) with the official download address of each
 - [Password leak check](https://highkeeplabs.com/password-check/)
 - [Guides about scams and fake downloads](https://highkeeplabs.com/guides/)

@@ -83,3 +83,10 @@
 @media (max-width: 640px) { .six { grid-template-columns: 1fr; } .pick3 { grid-template-columns: 1fr; } .two { columns: 1; } .cmp th, .cmp td { padding: 11px 12px; }
   .nums thead { display: none; } .nums tr { display: grid; grid-template-columns: auto 1fr; border-top: 1px solid var(--line); } .nums tr:first-child { border-top: 0; }
   .nums tbody th, .nums tbody td { border: 0; padding: 11px 12px 2px; } .nums tbody td:last-child { grid-column: 1 / -1; padding: 0 12px 11px; color: var(--muted); font-size: 14.5px; } }
+/* virus alerts */
+.va-parts { display: grid; grid-template-columns: auto 1fr; gap: 0; margin: 16px 0; border: 1px solid var(--line); border-radius: 12px; }
+.va-parts dt, .va-parts dd { margin: 0; padding: 9px 14px; border-top: 1px solid var(--line); }
+.va-parts dt { font: 600 14.5px/1.5 var(--code); overflow-wrap: anywhere; } .va-parts dd { color: var(--muted); font-size: 15.5px; }
+.va-parts dt:first-of-type, .va-parts dd:first-of-type { border-top: 0; }
+.lc h1, .crumbs { overflow-wrap: anywhere; }
+.lc ol code { display: inline-block; margin: 6px 0; padding: 2px 8px; overflow-wrap: anywhere; }

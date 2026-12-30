@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SettingsModifier:Win32/HostsFileHijack: Danger or Not?</title>
+<meta name="description" content="Defender says HostsFileHijack? It means the hosts file on your PC was changed. When that&#x27;s harmless, when it isn&#x27;t, and how to look.">
+<link rel="canonical" href="https://highkeeplabs.com/virus-alerts/hostsfilehijack/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="SettingsModifier:Win32/HostsFileHijack: Danger or Not?">
+<meta property="og:description" content="Defender says HostsFileHijack? It means the hosts file on your PC was changed. When that&#x27;s harmless, when it isn&#x27;t, and how to look.">
+<meta property="og:url" content="https://highkeeplabs.com/virus-alerts/hostsfilehijack/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SettingsModifier:Win32/HostsFileHijack: Danger or Not?", "description": "Defender says HostsFileHijack? It means the hosts file on your PC was changed. When that's harmless, when it isn't, and how to look.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://highkeeplabs.com/virus-alerts/hostsfilehijack/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Virus alerts", "item": "https://highkeeplabs.com/virus-alerts/"}, {"@type": "ListItem", "position": 3, "name": "SettingsModifier:Win32/HostsFileHijack", "item": "https://highkeeplabs.com/virus-alerts/hostsfilehijack/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <a href="/virus-alerts/">Virus alerts</a> / <span>SettingsModifier:Win32/HostsFileHijack</span></p>
+<h1>SettingsModifier:Win32/HostsFileHijack</h1>
+<div class="lc-result is-v warn"><h2>Look into the file, it takes a minute</h2><p>The hosts file is a small list on your PC that can send a web address somewhere else. Defender warns when the list touches certain addresses, for example Microsoft's.</p></div>
+<h2>Look at it</h2>
+<ol><li>Open Notepad.</li><li>Open <code>C:\Windows\System32\drivers\etc\hosts</code>. Choose "All files" to see it.</li><li>Ignore every line that starts with <code>#</code>.</li></ol>
+<div class="tw"><table class="cmp"><thead><tr><th></th><th>Meaning</th></tr></thead><tbody><tr><th>Lines with 0.0.0.0 or 127.0.0.1 and Microsoft addresses</th><td>A privacy tool blocks Windows' data collection. Harmless if you wanted that, but it can also block updates</td></tr><tr><th>Lines with antivirus websites</th><td>Bad sign. Malware does this so you can't get help</td></tr><tr><th>Lines with your bank, email or shop and another number</th><td>Bad sign. It can send you to a fake site</td></tr><tr><th>No other lines</th><td>Defender has already reset the file</td></tr></tbody></table></div>
+<h2>What to do now</h2>
+<p>Didn't change it on purpose? Let Defender remove the change, scan the whole PC, and change the passwords you typed in lately, from another device.</p>
+<p>Another name? <a href="/virus-alerts/"><b>Paste it here</b></a> and see what it means.</p>
+<aside class="cta-box">
+<h2>Get a second opinion</h2>
+<p>Highkeep scans your PC next to Microsoft Defender, so you don't have to remove anything. The scan is free and needs no account.</p>
+<a class="btn btn-main only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a><a class="btn btn-main only-phone" href="mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com">Send it to my PC</a>
+</aside>
+<p class="is-src">Checked December 2026. Sources: <a href="https://betanews.com/article/windows-10-telemetry-hosts-file-hijack-warning" rel="noopener nofollow">BetaNews</a>, <a href="https://www.ghacks.net/2020/08/04/microsoft-defender-flags-hosts-files-with-microsoft-server-redirects-as-malicious/" rel="noopener nofollow">gHacks</a>, <a href="https://support.microsoft.com/help/2764944/" rel="noopener nofollow">Microsoft on the hosts file alert</a>. Something wrong? <a href="/report/">Tell us</a>.</p>
+</main>
+<footer><p>© 2026 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>
