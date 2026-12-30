@@ -76,5 +76,29 @@
   "title": "29 fake Roblox sites",
   "text": "29 known copies of Roblox, all reported on public blocklists. Only log in on roblox.com.\n\nCheck any link for free: https://highkeeplabs.com/fake-sites/\n\nThe voice is computer-generated.\n\n#scamalert #cybersecurity #onlinesafety #roblox",
   "date": "Jan 12, 2027"
+ },
+ {
+  "id": "steps-wacatac",
+  "title": "Trojan:Win32/Wacatac: virus or false alarm?",
+  "text": "Defender uses this name for many different files. Where the file came from tells you more than the name does.\n\nWhat any virus alert means: highkeeplabs.com/virus-alerts\n\n#scamalert #cybersecurity #onlinesafety #windowsdefender #wacatac #virus #pctips\n\nThe voice is computer-generated.",
+  "date": ""
+ },
+ {
+  "id": "steps-winring",
+  "title": "Winring0 alert in Windows Defender explained",
+  "text": "Not a virus, but not a mistake either. Update your fan or RGB program instead of adding an exception.\n\nWhat any virus alert means: highkeeplabs.com/virus-alerts\n\n#scamalert #cybersecurity #onlinesafety #pcgaming #fancontrol #openrgb #windowsdefender\n\nThe voice is computer-generated.",
+  "date": ""
+ },
+ {
+  "id": "steps-remediation",
+  "title": "Windows Defender: \"Remediation incomplete\" fix",
+  "text": "Defender found something and couldn't finish removing it. Three steps, in this order.\n\nWhat any virus alert means: highkeeplabs.com/virus-alerts\n\n#scamalert #cybersecurity #onlinesafety #windowsdefender #windows11 #pctips #virus\n\nThe voice is computer-generated.",
+  "date": ""
+ },
+ {
+  "id": "steps-admin",
+  "title": "\"Your IT administrator has limited access\" on your own PC",
+  "text": "You see this when something switched a part of Windows Security off. These are the usual reasons.\n\nWhat any virus alert means: highkeeplabs.com/virus-alerts\n\n#scamalert #cybersecurity #onlinesafety #windows11 #windowsdefender #pctips\n\nThe voice is computer-generated.",
+  "date": ""
  }
 ]
