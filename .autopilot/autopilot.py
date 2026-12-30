@@ -39,6 +39,7 @@ STATE_DIR = Path(os.environ.get("AUTOPILOT_STATE", ROOT / ".autopilot-state"))
 STATE_FILE = STATE_DIR / "state.json"
 SITE = "https://highkeeplabs.com"
 DOWNLOAD = "https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe"
+SEND = "mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com"      # phones can't run a Windows program
 DRY = os.environ.get("AUTOPILOT_DRY_RUN", "") == "1"
 TODAY = dt.date.fromisoformat(os.environ["AUTOPILOT_DATE"]) if os.environ.get("AUTOPILOT_DATE") else dt.datetime.now(dt.timezone.utc).date()
 LISTS = [
@@ -460,7 +461,8 @@ def write_article(data: dict, new: dict, week_new_known: bool) -> tuple[str, str
     parts.append('<aside class="cta-box"><h2>Let your PC catch the fakes for you</h2><p>Highkeep blocks scam and fake '
                  'download sites, hides sponsored search results, and shows which links are safe before you click. '
                  'Free for Windows 10 and 11.</p>'
-                 f'<a class="btn btn-main" href="{DOWNLOAD}">Download Highkeep free</a></aside>')
+                 f'<a class="btn btn-main only-pc" href="{DOWNLOAD}">Download Highkeep free</a>'
+                 f'<a class="btn btn-main only-phone" href="{SEND}">Send it to my PC</a></aside>')
     parts.append('<p class="fine">Numbers come from the public <a href="https://github.com/hagezi/dns-blocklists">HaGeZi '
                  'DNS blocklists</a>, checked with the same look-alike rules the Highkeep extension uses. A site is counted when its address uses a brand\'s name or a near copy of it and it isn\'t one of that brand\'s real domains. "New" means added to '
                  'the lists since last week, not necessarily created this week.</p>')

@@ -101,7 +101,8 @@ def build(root: Path, data: dict[str, list[str]], brands: dict, near, shell, tod
     changed = []
     show = lambda ds: '<ul class="fakes">' + "".join(f"<li><code>{e(d.rsplit('.', 1)[0])}[.]{e(d.rsplit('.', 1)[1])}</code></li>" for d in ds) + "</ul>"
     cta = (f'<aside class="cta-box"><h2>Block them all</h2><p>Highkeep stops scam sites before they load, and shows which links are '
-           f'fake before you click. Free for Windows 10 and 11.</p><a class="btn btn-main" href="{download}">Download Highkeep free</a></aside>')
+           f'fake before you click. Free for Windows 10 and 11.</p><a class="btn btn-main only-pc" href="{download}">Download Highkeep free</a>'
+           '<a class="btn btn-main only-phone" href="mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com">Send it to my PC</a></aside>')
 
     def write(path: str, title: str, desc: str, body: str):
         head, top, bottom = shell()

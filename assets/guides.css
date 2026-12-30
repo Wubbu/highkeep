@@ -179,3 +179,10 @@ h2 { font-weight: 700; }
 .nav nav a.btn-main:hover { background: #8b5cf6; }
 
 :root { --night: #0b0812; }
+
+/* download buttons: phones can't run a Windows program, so they get a way to send it to a PC */
+.only-phone { display: none; }
+@media (hover: none) and (pointer: coarse) and (max-width: 900px) {
+  .btn.only-pc { display: none; }
+  .btn.only-phone { display: inline-flex; }
+}

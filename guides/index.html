@@ -6,7 +6,7 @@
 <title>Online Safety Guides: Fake Downloads, Scams and Safe Downloads | Highkeep</title>
 <meta name="description" content="Guides to staying safe on Windows: how to spot fake download sites, common scams, and where to safely download 50+ popular apps.">
 <link rel="canonical" href="https://highkeeplabs.com/guides/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -20,12 +20,13 @@
 <meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://highkeeplabs.com/guides/"}]}</script>
+<script src="/assets/get.js" defer></script>
 </head>
 <body>
 <div class="wrap">
 <header class="nav">
   <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
-  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
 </header>
 <main>
 <p class="crumbs"><a href="/">Home</a> / <span>Guides</span></p>
@@ -40,7 +41,7 @@
 <aside class="cta-box">
 <h2>Let your PC catch the fakes for you</h2>
 <p>Highkeep blocks scam and fake download sites, hides sponsored search results, and shows which links are safe before you click. Free for Windows 10 and 11.</p>
-<a class="btn btn-main" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a>
+<a class="btn btn-main only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a><a class="btn btn-main only-phone" href="mailto:?subject=Highkeep&amp;body=https%3A%2F%2Fhighkeeplabs.com">Send it to my PC</a>
 </aside>
 </main>
 <footer><p>© 2026 Highkeep Labs · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>

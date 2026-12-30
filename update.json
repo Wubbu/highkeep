@@ -7,12 +7,12 @@
     "published": "2026-11-12T08:27:04Z",
     "notes": "Safer password vault (locks when your PC locks or sleeps, harder to crack) and a new update signing key.",
     "v2": {
-        "version": "0.24.1",
+        "version": "0.25.0",
         "runtime": "py312-qt612-r1",
-        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.24.1.hkupdate",
-        "sha256": "2c338fccdd2bf1e95294b0094e2602a1bd0267ad11341a10fa9b477c396db819",
+        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.25.0.hkupdate",
+        "sha256": "b5a6e088cd9c024462c55b5c6e9b9e2c9167cca8ccfe4318929531f50a748264",
         "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
-        "published": "2026-12-30T00:14:42Z",
-        "notes": "Fixes a bug where a Highkeep Pro key couldn't be activated."
+        "published": "2026-12-30T00:37:45Z",
+        "notes": "Pick a Pro plan right in the app, and Highkeep offers to turn Pro on when you copy your key. Clearer alerts, visible ticks, and fixes across the app and Highkeep Shield."
     }
 }
