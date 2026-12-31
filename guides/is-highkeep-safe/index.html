@@ -39,7 +39,7 @@
 <h2>It's signed</h2>
 <p>Right-click <code>HighkeepSetup.exe</code>, open <b>Properties</b>, then <b>Digital Signatures</b>. The signature shows the file comes from us and nobody changed it. Microsoft checked our identity before we could sign.</p>
 <h2>It's the same file for everyone</h2>
-<p>The current installer's SHA-256 is <code>8fbdbfc1fa041c4dc673063bba74bcb4fe036fd35122b7b13c01c66f727137dd</code>. In PowerShell, <code>Get-FileHash HighkeepSetup.exe</code> shows the number of your copy.</p>
+<p>The current installer's SHA-256 is <code>10287ad81a65eb1c61895f86a13b1a28b59a388bb59423c254262cf3096c34e8</code>. In PowerShell, <code>Get-FileHash HighkeepSetup.exe</code> shows the number of your copy.</p>
 <h2>It's in Microsoft's app catalog</h2>
 <p>You can also install it with winget, the package manager that comes with Windows: <code>winget install HighkeepLabs.Highkeep</code>. Microsoft's checks run on every version there. That's no seal of approval, but it's one more look.</p>
 <h2>What it sends</h2>
@@ -47,7 +47,7 @@
 <h2>Why Windows may warn you</h2>
 <p>"Windows protected your PC" appears for any program that not many people have downloaded yet. It isn't a virus alert.</p>
 <h2>Why some virus scanners flag it</h2>
-<p>If you <a href="https://www.virustotal.com/gui/file/8fbdbfc1fa041c4dc673063bba74bcb4fe036fd35122b7b13c01c66f727137dd">look it up on VirusTotal</a>, a few of the 60 or more scanners there may say "trojan". They're guessing: a new program that looks after your passwords and watches other programs can resemble the things it protects you from. We ask their makers to fix these mistakes. Microsoft and Ikarus checked the files we sent and removed their alerts, but a new version can bring the guess back. <a href="/virus-alerts/">What such names mean</a></p>
+<p>If you <a href="https://www.virustotal.com/gui/file/10287ad81a65eb1c61895f86a13b1a28b59a388bb59423c254262cf3096c34e8">look it up on VirusTotal</a>, one or two of the 60 or more scanners there may call it malicious. They're guessing: a new program that looks after your passwords and watches other programs can resemble the things it protects you from. We ask their makers to fix these mistakes. Microsoft and Ikarus checked the files we sent and removed their alerts, but a new version can bring the guess back. Since version 0.27.0 the installer comes in a common format (Inno Setup), so scanners can open it and look at every file. <a href="/virus-alerts/">What such names mean</a></p>
 <p>We also check each installer with an up-to-date Microsoft Defender on Windows.</p>
 <h2>You can leave anytime</h2>
 <p>Uninstall it in Windows Settings, under Apps. Pro has a 30-day refund, and a free trial that needs no card.</p>

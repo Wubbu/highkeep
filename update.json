@@ -7,12 +7,12 @@
     "published": "2026-11-12T08:27:04Z",
     "notes": "Safer password vault (locks when your PC locks or sleeps, harder to crack) and a new update signing key.",
     "v2": {
-        "version": "0.26.0",
+        "version": "0.27.0",
         "runtime": "py312-qt612-r1",
-        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.26.0.hkupdate",
-        "sha256": "03b1fa123d22205f61b9f4d134514f88ff4c929bc27d30647c45c5f89f5f756c",
+        "update_url": "https://highkeeplabs.com/downloads/Highkeep-0.27.0.hkupdate",
+        "sha256": "ac5b0a379e625959f3b11f0661bd481ed4d4a7aaa67fb93510ebe94169bb6096",
         "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
-        "published": "2026-12-30T02:44:27Z",
-        "notes": "30 days to get your money back, and a short weekly summary of what was blocked."
+        "published": "2026-12-31T01:39:06Z",
+        "notes": "A new, smaller installer, and a fix for a rare crash."
     }
 }
