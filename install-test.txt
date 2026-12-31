@@ -1,0 +1,82 @@
+windows: Microsoft Windows Server 2025 Datacenter
+windows after start: HighkeepSetup.tmp: Highkeep Setup | WindowsTerminal: C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+by hand: closed True, exit code: 0, windows: Highkeep: Highkeep | WindowsTerminal: C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+by hand: installed True, running 3, setup folder left False
+
+2026-12-31 09:05:01.188   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\asyncio\exceptions.py
+2026-12-31 09:05:01.307   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\email\errors.py
+2026-12-31 09:05:01.507   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\email\__pycache__\errors.cpython-312.pyc
+2026-12-31 09:05:03.747   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\site-packages\shiboken6\include\shiboken6\sbkerrors.h
+2026-12-31 09:05:03.916   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\urllib\error.py
+2026-12-31 09:05:03.930   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\urllib\__pycache__\error.cpython-312.pyc
+2026-12-31 09:05:03.997   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\xml\sax\_exceptions.py
+2026-12-31 09:05:08.412   Highkeep --setup: exit code 0
+
+setup finished: True, exit code: 0
+
+2026-12-31 09:05:46.323   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\asyncio\exceptions.py
+2026-12-31 09:05:46.482   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\email\errors.py
+2026-12-31 09:05:46.619   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\email\__pycache__\errors.cpython-312.pyc
+2026-12-31 09:05:49.879   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\site-packages\shiboken6\include\shiboken6\sbkerrors.h
+2026-12-31 09:05:50.170   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\urllib\error.py
+2026-12-31 09:05:50.187   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\urllib\__pycache__\error.cpython-312.pyc
+2026-12-31 09:05:50.291   Dest filename: C:\Program Files\Highkeep Setup\_runtime\python\Lib\xml\sax\_exceptions.py
+2026-12-31 09:05:57.211   Highkeep --setup: exit code 0
+
+--- session: 2, signed-in:  USERNAME              SESSIONNAME        ID  STATE   IDLE TIME  LOGON TIME | >runneradmin           console             2  Active      none   12/31/2026 8:53 AM
+[09:05:58] after setup
+    WindowsTerminal 6060: 48 s, 86 MB
+    svchost 6452: 47 s, 18 MB
+    MsMpEng 4324: 21 s, 177 MB
+    System 4: 16 s, 0 MB
+    explorer 1916: 10 s, 162 MB
+    svchost 6316: 5 s, 44 MB
+[09:06:43] 45 s later
+    Highkeep 5244: 59 s, 166 MB
+    WindowsTerminal 6060: 52 s, 85 MB
+    svchost 6452: 47 s, 18 MB
+    MsMpEng 4324: 21 s, 177 MB
+    System 4: 16 s, 0 MB
+    explorer 1916: 10 s, 159 MB
+installed: True, version: 0.28.0
+program files: 65, not validly signed: 0 
+[09:06:47] signatures checked
+    Highkeep 5244: 69 s, 183 MB
+    WindowsTerminal 6060: 52 s, 85 MB
+    svchost 6452: 47 s, 18 MB
+    MsMpEng 4324: 21 s, 177 MB
+    System 4: 17 s, 0 MB
+    explorer 1916: 10 s, 159 MB
+running: 3
+uninstall entry: 0.28.0
+tasks: Highkeep, Highkeep Guard
+setup folder left: False
+[09:06:48] tasks listed
+    Highkeep 5244: 73 s, 162 MB
+    WindowsTerminal 6060: 52 s, 85 MB
+    svchost 6452: 47 s, 18 MB
+    MsMpEng 4324: 21 s, 177 MB
+    System 4: 17 s, 0 MB
+    explorer 1916: 10 s, 159 MB
+task Highkeep: state Running, last run 12/31/2026 09:05:57, result 267009, user runneradmin  Interactive
+task Highkeep Guard: state Ready, last run 11/30/1999 00:00:00, result 267011, user runneradmin  Interactive
+--- highkeep.log
+[2026-12-31 09:05:09] 3140 started 0.28.0 --tray
+[2026-12-31 09:05:18] 1220 another copy is running: 3140 0.28.0
+[2026-12-31 09:05:52] 3140 closing: asked by another copy (update or uninstall)
+[2026-12-31 09:05:52] 3140 quit
+[2026-12-31 09:05:52] 3140 stopped
+[2026-12-31 09:05:57] 7860 started 0.28.0 --tray
+--- native-crash.log
+Windows fatal exception: access violation
+
+Current thread 0x00001ed8 (most recent call first):
+  File "Highkeep/app/highkeep_app.py", line 6088 in main
+  File "Highkeep/app/highkeep_app.py", line 6092 in <module>
+[09:06:49] end
+    Highkeep 5244: 74 s, 174 MB
+    WindowsTerminal 6060: 52 s, 85 MB
+    svchost 6452: 47 s, 18 MB
+    MsMpEng 4324: 21 s, 176 MB
+    System 4: 17 s, 0 MB
+    explorer 1916: 10 s, 159 MB
