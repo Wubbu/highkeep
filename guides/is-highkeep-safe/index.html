@@ -39,15 +39,16 @@
 <h2>It's signed</h2>
 <p>Right-click <code>HighkeepSetup.exe</code>, open <b>Properties</b>, then <b>Digital Signatures</b>. The signature shows the file comes from us and nobody changed it. Microsoft checked our identity before we could sign.</p>
 <h2>It's the same file for everyone</h2>
-<p>The current installer's SHA-256 is <code>10287ad81a65eb1c61895f86a13b1a28b59a388bb59423c254262cf3096c34e8</code>. In PowerShell, <code>Get-FileHash HighkeepSetup.exe</code> shows the number of your copy.</p>
+<p>The current installer's SHA-256 is <code>5e972d8994029c98f280087a3a862aa4e81710e9985f60646eb602ddf66c1713</code>. In PowerShell, <code>Get-FileHash HighkeepSetup.exe</code> shows the number of your copy.</p>
 <h2>It's in Microsoft's app catalog</h2>
 <p>You can also install it with winget, the package manager that comes with Windows: <code>winget install HighkeepLabs.Highkeep</code>. Microsoft's checks run on every version there. That's no seal of approval, but it's one more look.</p>
 <h2>What it sends</h2>
 <p>It downloads updates and scam lists, and checks your license if you have Pro. It never uploads your files, your browsing or your passwords. If you check an email address for leaks, that address goes to the free service that answers. There's no account. The <a href="/privacy/">privacy policy</a> lists every connection.</p>
 <h2>Why Windows may warn you</h2>
 <p>"Windows protected your PC" appears for any program that not many people have downloaded yet. It isn't a virus alert.</p>
-<h2>Why some virus scanners flag it</h2>
-<p>If you <a href="https://www.virustotal.com/gui/file/10287ad81a65eb1c61895f86a13b1a28b59a388bb59423c254262cf3096c34e8">look it up on VirusTotal</a>, one or two of the 60 or more scanners there may call it malicious. They're guessing: a new program that looks after your passwords and watches other programs can resemble the things it protects you from. We ask their makers to fix these mistakes. Microsoft and Ikarus checked the files we sent and removed their alerts, but a new version can bring the guess back. Since version 0.27.0 the installer comes in a common format (Inno Setup), so scanners can open it and look at every file. <a href="/virus-alerts/">What such names mean</a></p>
+<h2>What virus scanners say</h2>
+<p><!--scan:long-->On December 31, 2026, none of the 69 scanners on VirusTotal that answered flagged version 0.28.0. <a href="https://www.virustotal.com/gui/file/5e972d8994029c98f280087a3a862aa4e81710e9985f60646eb602ddf66c1713">See the report</a>.<!--/scan--></p>
+<p>A few flagged earlier versions, and that can happen again. They're guessing: a new program that looks after your passwords and watches other programs can resemble the things it protects you from. Then we ask their makers to fix it, like Microsoft and Ikarus did, and look for habits of our own that seem suspicious. The installer is made with Inno Setup, so scanners can open it and look at every file. <a href="/virus-alerts/">What such names mean</a></p>
 <p>We also check each installer with an up-to-date Microsoft Defender on Windows.</p>
 <h2>You can leave anytime</h2>
 <p>Uninstall it in Windows Settings, under Apps. Pro has a 30-day refund, and a free trial that needs no card.</p>
