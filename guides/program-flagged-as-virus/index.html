@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Program Is Flagged as a Virus? How We Got From 3 to 0</title>
+<meta name="description" content="Our own program was called a virus by 3 scanners, now it&#x27;s 0 of 69. What was wrong, what helped, and where to report a false alarm.">
+<link rel="canonical" href="https://highkeeplabs.com/guides/program-flagged-as-virus/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="Your Program Is Flagged as a Virus? How We Got From 3 to 0">
+<meta property="og:description" content="Our own program was called a virus by 3 scanners, now it&#x27;s 0 of 69. What was wrong, what helped, and where to report a false alarm.">
+<meta property="og:url" content="https://highkeeplabs.com/guides/program-flagged-as-virus/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Your Program Is Flagged as a Virus? How We Got From 3 to 0", "description": "Our own program was called a virus by 3 scanners, now it's 0 of 69. What was wrong, what helped, and where to report a false alarm.", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "mainEntityOfPage": "https://highkeeplabs.com/guides/program-flagged-as-virus/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://highkeeplabs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Flagged as a virus", "item": "https://highkeeplabs.com/guides/program-flagged-as-virus/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my PyInstaller program flagged as a virus?", "acceptedAnswer": {"@type": "Answer", "text": "A one-file build unpacks itself to the temp folder and starts from there, and malware made with the same tool looks nearly the same. Build a folder instead (--onedir), put it into a normal installer, leave UPX off, and report what's left."}}, {"@type": "Question", "name": "How many alerts are normal for a new program?", "acceptedAnswer": {"@type": "Answer", "text": "One to three from scanners that guess is common. With five or more, or if Microsoft, ESET or Kaspersky name a real family, look for the cause first."}}, {"@type": "Question", "name": "Does an expensive EV certificate make the alerts go away?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. Ours were gone after we changed how the program behaves. We sign with a normal certificate from Microsoft's Artifact Signing."}}, {"@type": "Question", "name": "How long does a false alarm report take?", "acceptedAnswer": {"@type": "Answer", "text": "Usually a few days. The fix is often only for that one file, so a new version can be flagged again."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span>Flagged as a virus</span></p>
+<article>
+<h1>Your program gets flagged as a virus? How we fixed ours</h1>
+<p class="lede">We make an antivirus, and other antivirus programs called it a virus. In one week we went from 3 alerts on VirusTotal to 0 of 69. Here's what was wrong, what helped and what didn't.</p>
+<div class="tw"><table class="cmp"><thead><tr><th>Our installer</th><th>Alerts</th><th>What we had changed</th></tr></thead><tbody>
+<tr><th>0.26.0</th><td>3 of 64</td><td>Signed, but with an installer format of our own</td></tr>
+<tr><th>0.27.0</th><td>1 of 68</td><td>A normal Inno Setup installer, and a simpler start program</td></tr>
+<tr><th>0.28.0</th><td><b>0 of 69</b></td><td>No more hidden scripts during setup and start</td></tr>
+</tbody></table></div>
+<p><a href="https://www.virustotal.com/gui/file/5e972d8994029c98f280087a3a862aa4e81710e9985f60646eb602ddf66c1713" rel="noopener">The result on VirusTotal</a>. It can change, because scanners get new rules every day.</p>
+<h2>What made us look like malware</h2>
+<ul>
+<li><b>A file scanners couldn't open.</b> Our installer was a program with a zip stuck to its end. Malware is packed the same way, and a scanner that can't look inside has to guess. An Inno Setup, NSIS or MSI installer can be opened.</li>
+<li><b>A program that unpacks itself.</b> One .exe that writes other programs to the temp folder and starts them is what a "dropper" does. Python people know this from one-file builds. A normal folder with an installer looks far less strange.</li>
+<li><b>Hidden PowerShell scripts.</b> We used small scripts with random names for shortcuts and tasks. We replaced them with normal Windows functions.</li>
+<li><b>Commands that change a lot.</b> Taking ownership of files with <code>takeown</code> is rarely needed. If you can do without it, do.</li>
+</ul>
+<h2>What didn't help on its own</h2>
+<p><b>Signing.</b> All our files had a valid signature when three scanners flagged them. Sign anyway: it tells people who made the file, and it helps with SmartScreen over time. It just doesn't explain odd behavior away.</p>
+<h2>What to do, in this order</h2>
+<ol>
+<li><b>Make sure it really is a false alarm.</b> Scan your build PC and your packages. If a library was hacked, the scanner is right.</li>
+<li><b>Read the alert.</b> Names with "ml", "gen", "heur" or "AI" are guesses. A real family name deserves a closer look. <a href="/virus-alerts/">Paste the name here</a> to see what it means.</li>
+<li><b>Open the "Behavior" tab on VirusTotal,</b> a few hours after the scan. It lists what your program did on a test PC. That's where we found most of our own mistakes.</li>
+<li><b>Remove what you don't need.</b> Self-unpacking, packers like UPX, hidden scripts, random file names, starting with Windows without asking.</li>
+<li><b>Report the rest.</b> Send the file to each scanner that still flags it. Say who you are, what the program does, and link to your site. Ikarus and Microsoft answered us within days and removed their alerts.</li>
+<li><b>Release less often.</b> Every new file starts from zero. Send small updates through your own updater and keep the same installer for a while.</li>
+</ol>
+<h2>Where to report a false alarm</h2>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/wdsi/filesubmission" rel="noopener">Microsoft Defender</a>: choose "Software developer"</li>
+<li><a href="https://forums.malwarebytes.com/forum/122-false-positives/" rel="noopener">Malwarebytes</a>: a forum for false alarms</li>
+<li><a href="https://support.eset.com/kb141/?page=content&amp;id=SOLN141" rel="noopener">ESET</a></li>
+<li><a href="https://symsubmit.symantec.com" rel="noopener">Symantec</a></li>
+<li><a href="https://www.trendmicro.com/en_us/about/legal/detection-reevaluation.html" rel="noopener">Trend Micro</a></li>
+<li><a href="https://docs.virustotal.com/docs/false-positive-contacts" rel="noopener">VirusTotal's list</a> has the addresses of all the others</li>
+</ul>
+<h2>Please don't</h2>
+<ul>
+<li>Don't tell people to turn off their antivirus. That's what every cheat and crack says.</li>
+<li>Don't change random bytes until the scanners are quiet. It works for a day, and it's what malware does.</li>
+<li>Don't hide the alert. Write on your site which scanner flags the file and that you've reported it. <a href="/guides/is-highkeep-safe/">This is ours</a>.</li>
+</ul>
+<aside class="cta-box">
+<h2>Does Highkeep flag your program?</h2>
+<p>Then we'd like to know. Write to us with a link to the file, and a person will look at it.</p>
+<a class="btn btn-main" href="/report/">Report a false alarm</a>
+</aside>
+<p class="is-src">Our numbers are from December 2026. Sources: <a href="https://docs.virustotal.com/docs/false-positive-contacts" rel="noopener">VirusTotal: contacts for false alarms</a>, <a href="https://www.virustotal.com/gui/file/5e972d8994029c98f280087a3a862aa4e81710e9985f60646eb602ddf66c1713" rel="noopener">our report</a>.</p>
+<h2>Questions</h2>
+<details><summary>Why is my PyInstaller program flagged as a virus?</summary><p>A one-file build unpacks itself to the temp folder and starts from there, and malware made with the same tool looks nearly the same. Build a folder instead (--onedir), put it into a normal installer, leave UPX off, and report what's left.</p></details>
+<details><summary>How many alerts are normal for a new program?</summary><p>One to three from scanners that guess is common. With five or more, or if Microsoft, ESET or Kaspersky name a real family, look for the cause first.</p></details>
+<details><summary>Does an expensive EV certificate make the alerts go away?</summary><p>Not by itself. Ours were gone after we changed how the program behaves. We sign with a normal certificate from Microsoft's Artifact Signing.</p></details>
+<details><summary>How long does a false alarm report take?</summary><p>Usually a few days. The fix is often only for that one file, so a new version can be flagged again.</p></details>
+</article>
+</main>
+<footer><p>© 2027 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/scamdle/">Daily game</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>
