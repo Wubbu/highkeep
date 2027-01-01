@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Wubbu/highkeep-scam-checker",
+  "title": "Highkeep scam checker",
+  "description": "Check links and messages for scams, and explain virus alerts and Windows processes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://highkeeplabs.com/ai/",
+  "icons": [
+    {
+      "src": "https://highkeeplabs.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Wubbu/highkeep/releases/download/mcp-v1.0.0/highkeep-scam-checker.mcpb",
+      "fileSha256": "5b23092401789296f14efc527af93d32a2e49690a78dd889c99992789ca899ee",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

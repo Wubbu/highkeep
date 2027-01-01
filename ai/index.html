@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is It a Scam? Ask Claude or Another AI (Free Add-on)</title>
+<meta name="description" content="A free add-on for Claude, Cursor and other AI assistants. Ask if a link or message is a scam, or what a virus alert means.">
+<link rel="canonical" href="https://highkeeplabs.com/ai/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="Is It a Scam? Ask Claude or Another AI (Free Add-on)">
+<meta property="og:description" content="A free add-on for Claude, Cursor and other AI assistants. Ask if a link or message is a scam, or what a virus alert means.">
+<meta property="og:url" content="https://highkeeplabs.com/ai/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is It a Scam? Ask Claude or Another AI (Free Add-on)", "description": "A free add-on for Claude, Cursor and other AI assistants. Ask if a link or message is a scam, or what a virus alert means.", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "mainEntityOfPage": "https://highkeeplabs.com/ai/", "image": "https://highkeeplabs.com/assets/og.png", "author": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/"}, "publisher": {"@type": "Organization", "name": "Highkeep Labs", "url": "https://highkeeplabs.com/", "logo": {"@type": "ImageObject", "url": "https://highkeeplabs.com/assets/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "For AI assistants", "item": "https://highkeeplabs.com/ai/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it make Claude open dangerous sites?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only looks at the address and never visits the site."}}, {"@type": "Question", "name": "Can it be wrong?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A brand-new scam may not be on the list yet, so \"no known threats\" is a good sign, not proof. Is a safe site on the list? Tell us."}}, {"@type": "Question", "name": "Is this the Highkeep antivirus?", "acceptedAnswer": {"@type": "Answer", "text": "No, just a small helper. The Highkeep app for Windows scans files and blocks scam sites while you browse. It's free too."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <span>For AI assistants</span></p>
+<article>
+<h1>Ask your AI assistant if it's a scam</h1>
+<p class="lede">A free add-on for Claude and other assistants. It checks links and messages against our list of dangerous sites, so the answer isn't a guess.</p>
+<aside class="cta-box">
+<h2>Get the add-on</h2>
+<p>Free, no account. For Windows and Mac.</p>
+<a class="btn btn-main" href="https://github.com/Wubbu/highkeep/releases/download/mcp-v1.0.0/highkeep-scam-checker.mcpb">Download for Claude</a>
+</aside>
+<h2>What you can ask</h2>
+<ul>
+<li>"Is steamcomunity.com real?"</li>
+<li>"My mom got this text. Is it a scam?" and paste the text</li>
+<li>"What does Trojan:Win32/Wacatac.B!ml mean?"</li>
+<li>"Why are there 70 svchost.exe in Task Manager?"</li>
+</ul>
+<h2>How to install it</h2>
+<ol>
+<li>Get the Claude app for your computer, if you don't have it.</li>
+<li>Download the add-on and double-click the file.</li>
+<li>Click Install.</li>
+</ol>
+<p>Nothing happens when you double-click? Drag the file into the Claude window.</p>
+<h2>Other assistants</h2>
+<p>It works with any app that runs local MCP servers, like Cursor or VS Code. The file is a normal zip: unpack it and add <code>node server/index.js</code> as a server. You need Node.js 18 or newer. In the MCP registry it's called <code>io.github.Wubbu/highkeep-scam-checker</code>.</p>
+<h2>What we get to see</h2>
+<p>Not your links and not your messages. The add-on downloads a piece of our list and compares on your computer. Your assistant does see what you type, like always.</p>
+<p>No AI? Use the <a href="/link-check/">link checker</a> or the <a href="/message-check/">message checker</a>, right in the browser.</p>
+<h2>Questions</h2>
+<details><summary>Does it make Claude open dangerous sites?</summary><p>No. It only looks at the address and never visits the site.</p></details>
+<details><summary>Can it be wrong?</summary><p>Yes. A brand-new scam may not be on the list yet, so "no known threats" is a good sign, not proof. Is a safe site on the list? <a href="/report/">Tell us</a>.</p></details>
+<details><summary>Is this the Highkeep antivirus?</summary><p>No, just a small helper. The <a href="/">Highkeep app</a> for Windows scans files and blocks scam sites while you browse. It's free too.</p></details>
+</article>
+</main>
+<footer><p>© 2027 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/scamdle/">Daily game</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>

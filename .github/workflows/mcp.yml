@@ -1,0 +1,38 @@
+name: Add-on for AI assistants
+# mcp/server.json changed: put the add-on on a GitHub release of its own and register the version at
+# registry.modelcontextprotocol.io. The release is never "latest": the download buttons use that one for the Windows app.
+on:
+  push:
+    branches: [main]
+    paths: ["mcp/server.json", ".github/workflows/mcp.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          v=$(jq -r .version mcp/server.json); f=mcp/highkeep-scam-checker.mcpb; tag="mcp-v$v"
+          [ "$(sha256sum $f | cut -d' ' -f1)" = "$(jq -r '.packages[0].fileSha256' mcp/server.json)" ]
+          before=$(gh release view --json tagName -q .tagName)
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" "$f" --latest=false --title "Scam checker for AI assistants $v" --notes "An add-on for Claude and other AI assistants: check links and messages for scams, and ask what a virus alert or a Windows process means. How to install it: https://highkeeplabs.com/ai/ (This isn't the Highkeep app. Get that at https://highkeeplabs.com)"
+          fi
+          [ "$(gh release view --json tagName -q .tagName)" = "$before" ]
+      - name: Register
+        working-directory: mcp
+        run: |
+          set -euo pipefail
+          v=$(jq -r .version server.json); n=$(jq -rn --arg n "$(jq -r .name server.json)" '$n|@uri')
+          if curl -fsS "https://registry.modelcontextprotocol.io/v0/servers/$n/versions/$v" >/dev/null 2>&1; then echo "already registered"; exit 0; fi
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz -C /tmp mcp-publisher
+          /tmp/mcp-publisher login github-oidc
+          /tmp/mcp-publisher publish
+          curl -fsS "https://registry.modelcontextprotocol.io/v0/servers/$n/versions/$v" | head -c 900
