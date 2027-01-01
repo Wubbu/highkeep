@@ -11,6 +11,7 @@ Every day it:
      a Telegram channel.
   4. Once a week, publishes a "Scam Watch" article on highkeeplabs.com/blog (search engines get told by IndexNow).
   5. Refreshes the lists of known fake sites on highkeeplabs.com/fake-sites (fakesites.py).
+  6. Adds tomorrow's puzzles to the daily game highkeeplabs.com/scamdle (scamdle.py).
 
 It never posts in other people's communities, never comments, follows, likes or messages anyone.
 Secrets (Settings > Secrets and variables > Actions): BLUESKY_HANDLE + BLUESKY_APP_PASSWORD, MASTODON_URL + MASTODON_TOKEN,
@@ -33,6 +34,7 @@ import urllib.request
 from pathlib import Path
 
 import fakesites
+import scamdle
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE_DIR = Path(os.environ.get("AUTOPILOT_STATE", ROOT / ".autopilot-state"))
@@ -596,6 +598,10 @@ def main():
         log(f"Fake site lists: {len(fresh_pages)} page(s) changed")
     except Exception as exc:                             # the rest of the day's work goes on without them
         log(f"Fake site lists: error {type(exc).__name__}: {exc}")
+    try:
+        log("Scamdle: " + ("new puzzles added" if scamdle.refill(ROOT, TODAY) else "nothing to do"))
+    except Exception as exc:                             # the game has puzzles for weeks, so a bad day doesn't matter
+        log(f"Scamdle: error {type(exc).__name__}: {exc}")
     if (ROOT / "blog").is_dir():
         changed_urls += rebuild_blog_index()
         ensure_sitemap(changed_urls)
