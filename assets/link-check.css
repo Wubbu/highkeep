@@ -46,6 +46,7 @@
 .is-list li { margin: 0; } .is-list li[hidden] { display: none; }
 .is-list a { display: flex; align-items: center; height: 100%; box-sizing: border-box; padding: 11px 15px; border: 1px solid var(--line); border-radius: 12px; background: var(--stone); color: var(--text); text-decoration: none; }
 .is-list a:hover { border-color: var(--violet); }
+.is-list a { overflow-wrap: anywhere; min-width: 0; }
 .is-src { font-size: 15px; }
 /* comparisons, partners, buy */
 .tw { overflow-x: auto; margin: 26px 0; border: 1px solid var(--line); border-radius: 14px; background: var(--stone); }

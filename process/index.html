@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is This Process? Look Up Any Name in Task Manager</title>
+<meta name="description" content="svchost, conhost, dwm or csrss: what 61 Windows processes do, where the real file is, if you can end them, and how to spot a virus.">
+<link rel="canonical" href="https://highkeeplabs.com/process/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/link-check.css">
+<script src="/assets/get.js" defer></script>
+<script src="/assets/filter.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Highkeep">
+<meta property="og:title" content="What Is This Process? Look Up Any Name in Task Manager">
+<meta property="og:description" content="svchost, conhost, dwm or csrss: what 61 Windows processes do, where the real file is, if you can end them, and how to spot a virus.">
+<meta property="og:url" content="https://highkeeplabs.com/process/">
+<meta property="og:image" content="https://highkeeplabs.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://highkeeplabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Processes", "item": "https://highkeeplabs.com/process/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="/" aria-label="Highkeep home"><img src="/assets/icon-80.png" alt="" width="40" height="40"><b>HIGHKEEP</b></a>
+  <nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/password-check/">Breach check</a><a href="/#faq">Help</a><a class="btn btn-main btn-sm only-pc" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download</a></nav>
+</header>
+<main class="lc">
+<p class="crumbs"><a href="/">Home</a> / <span>Processes</span></p>
+<article>
+<h1>What is this process?</h1>
+<p class="lede">A strange name in Task Manager? Look it up. 61 names that people ask about, where the real file is, and if you can end it.</p>
+<div class="lc-form"><input id="q" type="search" placeholder="For example svchost" aria-label="Search for a process" autocomplete="off"></div>
+<section class="is-g"><h2>The core of Windows</h2>
+<ul class="is-list"><li><a class="good" href="/process/svchost/" title="Service Host">svchost.exe</a></li><li><a class="good" href="/process/explorer/" title="Windows Explorer">explorer.exe</a></li><li><a class="good" href="/process/ntoskrnl/" title="System">ntoskrnl.exe</a></li><li><a class="good" href="/process/dwm/" title="Desktop Window Manager">dwm.exe</a></li><li><a class="good" href="/process/csrss/" title="Client Server Runtime Process">csrss.exe</a></li><li><a class="good" href="/process/wininit/" title="Windows Start-Up Application">wininit.exe</a></li><li><a class="good" href="/process/winlogon/" title="Windows Logon Application">winlogon.exe</a></li><li><a class="good" href="/process/lsass/" title="Local Security Authority Process">lsass.exe</a></li><li><a class="good" href="/process/lsaiso/" title="Credential Guard &amp; VBS Key Isolation">LsaIso.exe</a></li><li><a class="good" href="/process/smss/" title="Windows Session Manager">smss.exe</a></li><li><a class="good" href="/process/services/" title="Services and Controller app">services.exe</a></li><li><a class="good" href="/process/fontdrvhost/" title="Usermode Font Driver Host">fontdrvhost.exe</a></li><li><a class="good" href="/process/userinit/" title="Userinit Logon Application">userinit.exe</a></li></ul></section>
+<section class="is-g"><h2>Windows in the background</h2>
+<ul class="is-list"><li><a class="good" href="/process/conhost/" title="Console Window Host">conhost.exe</a></li><li><a class="good" href="/process/dllhost/" title="COM Surrogate">dllhost.exe</a></li><li><a class="good" href="/process/taskhostw/" title="Host Process for Windows Tasks">taskhostw.exe</a></li><li><a class="good" href="/process/sihost/" title="Shell Infrastructure Host">sihost.exe</a></li><li><a class="good" href="/process/ctfmon/" title="CTF Loader">ctfmon.exe</a></li><li><a class="good" href="/process/runtimebroker/" title="Runtime Broker">RuntimeBroker.exe</a></li><li><a class="good" href="/process/spoolsv/" title="Spooler SubSystem App">spoolsv.exe</a></li><li><a class="good" href="/process/wmiprvse/" title="WMI Provider Host">WmiPrvSE.exe</a></li><li><a class="good" href="/process/unsecapp/" title="Sink to receive asynchronous callbacks for WMI client application">unsecapp.exe</a></li><li><a class="good" href="/process/wudfhost/" title="Windows Driver Foundation">WUDFHost.exe</a></li><li><a class="good" href="/process/audiodg/" title="Windows Audio Device Graph Isolation">audiodg.exe</a></li><li><a class="good" href="/process/dashost/" title="Device Association Framework Provider Host">dasHost.exe</a></li><li><a class="good" href="/process/wermgr/" title="Windows Problem Reporting">wermgr.exe</a></li><li><a class="good" href="/process/werfault/" title="Windows Problem Reporting">WerFault.exe</a></li></ul></section>
+<section class="is-g"><h2>Updates and Defender</h2>
+<ul class="is-list"><li><a class="good" href="/process/msmpeng/" title="Antimalware Service Executable">MsMpEng.exe</a></li><li><a class="good" href="/process/securityhealthsystray/" title="Windows Security notification icon">SecurityHealthSystray.exe</a></li><li><a class="good" href="/process/smartscreen/" title="Windows Defender SmartScreen">smartscreen.exe</a></li><li><a class="good" href="/process/tiworker/" title="Windows Modules Installer Worker">TiWorker.exe</a></li><li><a class="good" href="/process/trustedinstaller/" title="Windows Modules Installer">TrustedInstaller.exe</a></li><li><a class="good" href="/process/mousocoreworker/" title="MoUSO Core Worker Process">MoUsoCoreWorker.exe</a></li><li><a class="good" href="/process/compattelrunner/" title="Microsoft Compatibility Telemetry">CompatTelRunner.exe</a></li><li><a class="good" href="/process/mssense/" title="Windows Defender Advanced Threat Protection">MsSense.exe</a></li></ul></section>
+<section class="is-g"><h2>Start, search and Store apps</h2>
+<ul class="is-list"><li><a class="good" href="/process/msedgewebview2/" title="Microsoft Edge WebView2">msedgewebview2.exe</a></li><li><a class="good" href="/process/searchindexer/" title="Microsoft Windows Search Indexer">SearchIndexer.exe</a></li><li><a class="good" href="/process/searchhost/" title="Search">SearchHost.exe</a></li><li><a class="good" href="/process/startmenuexperiencehost/" title="Windows Start Experience Host">StartMenuExperienceHost.exe</a></li><li><a class="good" href="/process/shellexperiencehost/" title="Windows Shell Experience Host">ShellExperienceHost.exe</a></li><li><a class="good" href="/process/applicationframehost/" title="Application Frame Host">ApplicationFrameHost.exe</a></li><li><a class="good" href="/process/backgroundtaskhost/" title="Background Task Host">backgroundTaskHost.exe</a></li><li><a class="good" href="/process/widgets/" title="Windows Widgets">Widgets.exe</a></li><li><a class="good" href="/process/phoneexperiencehost/" title="Microsoft Phone Link">PhoneExperienceHost.exe</a></li><li><a class="good" href="/process/crossdeviceservice/" title="Cross Device Service">CrossDeviceService.exe</a></li><li><a class="good" href="/process/hxtsr/" title="Microsoft Outlook Communications">HxTsr.exe</a></li></ul></section>
+<section class="is-g"><h2>Scripts and commands</h2>
+<ul class="is-list"><li><a class="good" href="/process/rundll32/" title="Windows host process (Rundll32)">rundll32.exe</a></li><li><a class="warn" href="/process/mshta/" title="Microsoft HTML Application host">mshta.exe</a></li><li><a class="warn" href="/process/wscript/" title="Microsoft Windows Based Script Host">wscript.exe</a></li><li><a class="good" href="/process/cmd/" title="Windows Command Processor">cmd.exe</a></li><li><a class="good" href="/process/powershell/" title="Windows PowerShell">powershell.exe</a></li><li><a class="warn" href="/process/msbuild/" title="MSBuild">MSBuild.exe</a></li></ul></section>
+<section class="is-g"><h2>Programs and drivers</h2>
+<ul class="is-list"><li><a class="good" href="/process/nvcontainer/" title="NVIDIA Container">nvcontainer.exe</a></li><li><a class="good" href="/process/nvdisplay-container/" title="NVIDIA Container">NVDisplay.Container.exe</a></li><li><a class="good" href="/process/rtkauduservice64/" title="Realtek HD Audio Universal Service">RtkAudUService64.exe</a></li><li><a class="good" href="/process/igfxem/" title="igfxEM Module">igfxEM.exe</a></li><li><a class="good" href="/process/steamwebhelper/" title="Steam Client WebHelper">steamwebhelper.exe</a></li><li><a class="good" href="/process/javaw/" title="Java">javaw.exe</a></li><li><a class="good" href="/process/acrotray/" title="AcroTray">acrotray.exe</a></li><li><a class="good" href="/process/adobearm/" title="Adobe Reader and Acrobat Manager">AdobeARM.exe</a></li><li><a class="good" href="/process/ccxprocess/" title="CCXProcess">CCXProcess.exe</a></li></ul></section>
+<p id="none" hidden>Not in the list. In Task Manager, right-click it and choose <i>Search online</i>, or scan the file.</p>
+<h2>Is a process a virus? Three quick checks</h2>
+<ol>
+<li><b>The folder.</b> Task Manager, <i>Details</i>, right-click, <i>Open file location</i>. Windows files are in C:\Windows, programs in C:\Program Files. Temp and Downloads are bad signs.</li>
+<li><b>The spelling.</b> scvhost isn't svchost. Read it letter by letter.</li>
+<li><b>The behavior.</b> Busy for hours though you do nothing, or back right after you end it? Scan the PC.</li>
+</ol>
+<aside class="cta-box">
+<h2>Not sure about yours?</h2>
+<p>Highkeep scans the programs that are running and the files behind them. Free, next to Microsoft Defender, no account.</p>
+<a class="btn btn-main" href="https://github.com/Wubbu/highkeep/releases/latest/download/HighkeepSetup.exe">Download Highkeep free</a>
+</aside>
+</article>
+</main>
+<footer><p>© 2027 Highkeep Labs · <a href="/compare/">Compare</a> · <a href="/guides/">Guides</a> · <a href="/scamdle/">Daily game</a> · <a href="/partners/">Partners</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a problem</a></p>
+<p class="fine">Highkeep isn't affiliated with the apps or companies named on this site. Names belong to their owners.</p></footer>
+</div>
+</body>
+</html>
