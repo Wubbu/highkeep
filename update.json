@@ -13,6 +13,9 @@
         "sha256": "8f1f5da663d886b1f6776fdd0824ad80b04fb933001f8c546a27186d601da754",
         "setup_url": "https://highkeeplabs.com/downloads/HighkeepSetup.exe",
         "published": "2026-12-31T09:33:48Z",
-        "notes": "Installs faster, and shows your security status right away."
+        "notes": "Installs faster, and shows your security status right away.",
+        "stores": {
+            "firefox": "https://addons.mozilla.org/firefox/addon/highkeep-shield/"
+        }
     }
 }
