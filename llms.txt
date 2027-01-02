@@ -16,6 +16,7 @@
 - [Free second opinion scan](https://highkeeplabs.com/second-opinion-scan/)
 - [Is it safe?](https://highkeeplabs.com/is-it-safe/): short answers about 120 PC programs, game tools and mods (Feather Client, Bloxstrap, Vencord, JDownloader, HWMonitor and more) with the official download address of each
 - [What is this process?](https://highkeeplabs.com/process/): 61 Windows processes (svchost.exe, conhost.exe, csrss.exe, MsMpEng.exe...): what each one does, the real folder, if you can end it, how to spot a fake. Checked on a real Windows in January 2027
+- [Lifetime antivirus](https://highkeeplabs.com/lifetime-antivirus/): who still sells an antivirus as a one-time purchase, and what five years cost elsewhere
 - [Highkeep Shield for Firefox](https://highkeeplabs.com/firefox/): the free browser add-on, in Mozilla's store: https://addons.mozilla.org/firefox/addon/highkeep-shield/
 - [Scam checker for AI assistants](https://highkeeplabs.com/ai/): a free local MCP server (check_link, check_message, explain_virus_alert, explain_process). In the MCP registry: io.github.Wubbu/highkeep-scam-checker
 - [Your program is flagged as a virus?](https://highkeeplabs.com/guides/program-flagged-as-virus/): for developers, how we went from 3 alerts on VirusTotal to 0 of 69

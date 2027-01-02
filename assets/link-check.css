@@ -91,3 +91,6 @@
 .va-parts dt:first-of-type, .va-parts dd:first-of-type { border-top: 0; }
 .lc h1, .crumbs { overflow-wrap: anywhere; }
 .lc ol code { display: inline-block; margin: 6px 0; padding: 2px 8px; overflow-wrap: anywhere; }
+/* small tables on phones, small print under a button */
+.cta-box .btn + .fine { margin: 12px 0 0; }
+@media (max-width: 520px) { .cmp { font-size: 14px; } .cmp th, .cmp td { padding: 10px 8px; } }
